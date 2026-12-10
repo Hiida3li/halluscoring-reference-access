@@ -1,0 +1,7 @@
+run,model,seed,split,best_epoch,auc,f1_macro,auc_pr
+baseline-chargram-sim,baseline-chargram-sim,,full_dev,,0.791644,0.554479,0.846159
+baseline-chargram-sim,baseline-chargram-sim,,clean_dev,,0.741233,0.532808,0.746721
+baseline-chargram-sim,baseline-chargram-sim,,heldout,,0.805813,0.581024,0.837258
+baseline-tfidf-lr,baseline-tfidf-lr,,full_dev,,0.841017,0.758553,0.879078
+baseline-tfidf-lr,baseline-tfidf-lr,,clean_dev,,0.789867,0.711779,0.768769
+baseline-tfidf-lr,baseline-tfidf-lr,,heldout,,0.662187,0.499934,0.780681

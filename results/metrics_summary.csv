@@ -1,0 +1,7 @@
+model,split,runs,auc_mean,auc_sd,f1_macro_mean,f1_macro_sd,auc_pr_mean,auc_pr_sd
+baseline-chargram-sim,full_dev,1,0.791644,,0.554479,,0.846159,
+baseline-chargram-sim,clean_dev,1,0.741233,,0.532808,,0.746721,
+baseline-chargram-sim,heldout,1,0.805813,,0.581024,,0.837258,
+baseline-tfidf-lr,full_dev,1,0.841017,,0.758553,,0.879078,
+baseline-tfidf-lr,clean_dev,1,0.789867,,0.711779,,0.768769,
+baseline-tfidf-lr,heldout,1,0.662187,,0.499934,,0.780681,

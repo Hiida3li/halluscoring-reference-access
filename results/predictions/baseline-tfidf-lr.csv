@@ -1,0 +1,1501 @@
+split,id,generator,prob
+dev,ScienceHallucination_878,QCRI/Fanar-1-9B-Instruct,0.541006
+dev,geographyHallucination_725,QCRI/Fanar-1-9B-Instruct,0.589715
+dev,islamicHallucination_824,QCRI/Fanar-1-9B-Instruct,0.574509
+dev,geographyHallucination_23,QCRI/Fanar-1-9B-Instruct,0.561080
+dev,31,Fanar,0.538958
+dev,historicHallucination_516,QCRI/Fanar-1-9B-Instruct,0.305740
+dev,177,Claude_Sonnet,0.755098
+dev,geographyHallucination_544,QCRI/Fanar-1-9B-Instruct,0.411998
+dev,495,Deepseek_v3,0.704151
+dev,historicHallucination_502,QCRI/Fanar-1-9B-Instruct,0.549372
+dev,11,Deepseek_v3,0.584712
+dev,741,GPT_o3,0.835193
+dev,geographyHallucination_847,QCRI/Fanar-1-9B-Instruct,0.332650
+dev,geographyHallucination_140,QCRI/Fanar-1-9B-Instruct,0.336965
+dev,99,Allam,0.651877
+dev,islamicHallucination_92,QCRI/Fanar-1-9B-Instruct,0.585129
+dev,599,Allam,0.706382
+dev,geographyHallucination_785,QCRI/Fanar-1-9B-Instruct,0.483223
+dev,ScienceHallucination_938,QCRI/Fanar-1-9B-Instruct,0.549848
+dev,historicHallucination_585,QCRI/Fanar-1-9B-Instruct,0.300274
+dev,geographyHallucination_697,QCRI/Fanar-1-9B-Instruct,0.185796
+dev,380,Claude_Sonnet,0.541745
+dev,403,Fanar,0.647749
+dev,446,Fanar,0.681318
+dev,141,Deepseek_v3,0.578211
+dev,historicHallucination_445,QCRI/Fanar-1-9B-Instruct,0.392750
+dev,geographyHallucination_823,QCRI/Fanar-1-9B-Instruct,0.327518
+dev,ScienceHallucination_871,QCRI/Fanar-1-9B-Instruct,0.280053
+dev,68,Deepseek_v3,0.471749
+dev,ScienceHallucination_894,QCRI/Fanar-1-9B-Instruct,0.292456
+dev,754,GPT_o3,0.841313
+dev,historicHallucination_597,QCRI/Fanar-1-9B-Instruct,0.368496
+dev,513,Allam,0.664577
+dev,ScienceHallucination_948,QCRI/Fanar-1-9B-Instruct,0.488058
+dev,ScienceHallucination_827,QCRI/Fanar-1-9B-Instruct,0.357731
+dev,349,Allam,0.699182
+dev,335,GPT_o3,0.632651
+dev,229,Allam,0.760075
+dev,geographyHallucination_611,QCRI/Fanar-1-9B-Instruct,0.384924
+dev,493,Claude_Sonnet,0.483048
+dev,geographyHallucination_103,QCRI/Fanar-1-9B-Instruct,0.494327
+dev,historicHallucination_477,QCRI/Fanar-1-9B-Instruct,0.386310
+dev,islamicHallucination_810,QCRI/Fanar-1-9B-Instruct,0.595994
+dev,579,Claude_Sonnet,0.480928
+dev,631,Deepseek_v3,0.538081
+dev,islamicHallucination_93,QCRI/Fanar-1-9B-Instruct,0.369326
+dev,historicHallucination_466,QCRI/Fanar-1-9B-Instruct,0.455609
+dev,93,Deepseek_v3,0.659254
+dev,geographyHallucination_2,QCRI/Fanar-1-9B-Instruct,0.274841
+dev,ScienceHallucination_858,QCRI/Fanar-1-9B-Instruct,0.518453
+dev,72,GPT_o3,0.760981
+dev,648,Allam,0.743952
+dev,429,Claude_Sonnet,0.433127
+dev,islamicHallucination_828,QCRI/Fanar-1-9B-Instruct,0.746415
+dev,geographyHallucination_941,QCRI/Fanar-1-9B-Instruct,0.577947
+dev,225,Deepseek_v3,0.571578
+dev,geographyHallucination_82,QCRI/Fanar-1-9B-Instruct,0.575418
+dev,historicHallucination_424,QCRI/Fanar-1-9B-Instruct,0.746453
+dev,historicHallucination_464,QCRI/Fanar-1-9B-Instruct,0.442523
+dev,784,Claude_Sonnet,0.590762
+dev,geographyHallucination_57,QCRI/Fanar-1-9B-Instruct,0.325796
+dev,historicHallucination_452,QCRI/Fanar-1-9B-Instruct,0.270914
+dev,355,Deepseek_v3,0.267815
+dev,historicHallucination_444,QCRI/Fanar-1-9B-Instruct,0.388951
+dev,historicHallucination_599,QCRI/Fanar-1-9B-Instruct,0.347360
+dev,geographyHallucination_865,QCRI/Fanar-1-9B-Instruct,0.510760
+dev,ScienceHallucination_882,QCRI/Fanar-1-9B-Instruct,0.575238
+dev,ScienceHallucination_847,QCRI/Fanar-1-9B-Instruct,0.458640
+dev,ScienceHallucination_933,QCRI/Fanar-1-9B-Instruct,0.260953
+dev,669,GPT_o3,0.710729
+dev,762,Allam,0.650507
+dev,ScienceHallucination_864,QCRI/Fanar-1-9B-Instruct,0.371229
+dev,historicHallucination_479,QCRI/Fanar-1-9B-Instruct,0.215404
+dev,islamicHallucination_90,QCRI/Fanar-1-9B-Instruct,0.696051
+dev,ScienceHallucination_961,QCRI/Fanar-1-9B-Instruct,0.716148
+dev,495,Allam,0.789401
+dev,islamicHallucination_766,QCRI/Fanar-1-9B-Instruct,0.770043
+dev,ScienceHallucination_960,QCRI/Fanar-1-9B-Instruct,0.525776
+dev,482,GPT_o3,0.774977
+dev,islamicHallucination_752,QCRI/Fanar-1-9B-Instruct,0.524401
+dev,islamic_general_961,QCRI/Fanar-1-9B-Instruct,0.487395
+dev,ScienceHallucination_927,QCRI/Fanar-1-9B-Instruct,0.682953
+dev,geographyHallucination_404,QCRI/Fanar-1-9B-Instruct,0.341411
+dev,islamicHallucination_82,QCRI/Fanar-1-9B-Instruct,0.622794
+dev,islamicHallucination_777,QCRI/Fanar-1-9B-Instruct,0.746025
+dev,geographyHallucination_364,QCRI/Fanar-1-9B-Instruct,0.455316
+dev,historicHallucination_433,QCRI/Fanar-1-9B-Instruct,0.300228
+dev,157,Allam,0.528932
+dev,541,Claude_Sonnet,0.544336
+dev,322,Fanar,0.439520
+dev,historicHallucination_482,QCRI/Fanar-1-9B-Instruct,0.507210
+dev,741,Claude_Sonnet,0.825733
+dev,93,Claude_Sonnet,0.466031
+dev,ScienceHallucination_810,QCRI/Fanar-1-9B-Instruct,0.304005
+dev,ScienceHallucination_994,QCRI/Fanar-1-9B-Instruct,0.262367
+dev,482,Allam,0.821102
+dev,ScienceHallucination_988,QCRI/Fanar-1-9B-Instruct,0.628478
+dev,17,Fanar,0.491714
+dev,72,Fanar,0.667748
+dev,islamicHallucination_787,QCRI/Fanar-1-9B-Instruct,0.492623
+dev,islamicHallucination_801,QCRI/Fanar-1-9B-Instruct,0.691525
+dev,68,Fanar,0.412584
+dev,geographyHallucination_357,QCRI/Fanar-1-9B-Instruct,0.371971
+dev,199,Allam,0.674072
+dev,ScienceHallucination_867,QCRI/Fanar-1-9B-Instruct,0.351391
+dev,ScienceHallucination_842,QCRI/Fanar-1-9B-Instruct,0.627820
+dev,349,Claude_Sonnet,0.668888
+dev,362,GPT_o3,0.630953
+dev,islamicHallucination_868,QCRI/Fanar-1-9B-Instruct,0.515783
+dev,islamicHallucination_755,QCRI/Fanar-1-9B-Instruct,0.604563
+dev,islamicHallucination_745,QCRI/Fanar-1-9B-Instruct,0.666417
+dev,211,Fanar,0.802534
+dev,ScienceHallucination_862,QCRI/Fanar-1-9B-Instruct,0.303106
+dev,ScienceHallucination_975,QCRI/Fanar-1-9B-Instruct,0.582035
+dev,islamicHallucination_743,QCRI/Fanar-1-9B-Instruct,0.610571
+dev,historicHallucination_459,QCRI/Fanar-1-9B-Instruct,0.319321
+dev,geographyHallucination_177,QCRI/Fanar-1-9B-Instruct,0.415792
+dev,343,Claude_Sonnet,0.409183
+dev,631,Claude_Sonnet,0.556749
+dev,815,Deepseek_v3,0.532501
+dev,403,Allam,0.725008
+dev,343,Fanar,0.529191
+dev,islamic_general_958,QCRI/Fanar-1-9B-Instruct,0.705178
+dev,243,Fanar,0.446779
+dev,ScienceHallucination_879,QCRI/Fanar-1-9B-Instruct,0.568946
+dev,historicHallucination_450,QCRI/Fanar-1-9B-Instruct,0.285283
+dev,68,GPT_o3,0.471815
+dev,ScienceHallucination_813,QCRI/Fanar-1-9B-Instruct,0.443226
+dev,islamicHallucination_809,QCRI/Fanar-1-9B-Instruct,0.646705
+dev,historicHallucination_487,QCRI/Fanar-1-9B-Instruct,0.349756
+dev,historicHallucination_524,QCRI/Fanar-1-9B-Instruct,0.492116
+dev,640,Fanar,0.687823
+dev,ScienceHallucination_830,QCRI/Fanar-1-9B-Instruct,0.484637
+dev,islamicHallucination_815,QCRI/Fanar-1-9B-Instruct,0.714630
+dev,798,Claude_Sonnet,0.580336
+dev,ScienceHallucination_966,QCRI/Fanar-1-9B-Instruct,0.393660
+dev,ScienceHallucination_942,QCRI/Fanar-1-9B-Instruct,0.703387
+dev,617,Deepseek_v3,0.535337
+dev,historicHallucination_529,QCRI/Fanar-1-9B-Instruct,0.309194
+dev,islamicHallucination_863,QCRI/Fanar-1-9B-Instruct,0.591490
+dev,ScienceHallucination_903,QCRI/Fanar-1-9B-Instruct,0.128701
+dev,historicHallucination_593,QCRI/Fanar-1-9B-Instruct,0.677292
+dev,11,Fanar,0.713767
+dev,587,GPT_o3,0.586336
+dev,islamicHallucination_864,QCRI/Fanar-1-9B-Instruct,0.725678
+dev,ScienceHallucination_815,QCRI/Fanar-1-9B-Instruct,0.490305
+dev,716,Claude_Sonnet,0.495661
+dev,geographyHallucination_849,QCRI/Fanar-1-9B-Instruct,0.569206
+dev,778,GPT_o3,0.703523
+dev,historicHallucination_430,QCRI/Fanar-1-9B-Instruct,0.281383
+dev,islamicHallucination_789,QCRI/Fanar-1-9B-Instruct,0.737141
+dev,geographyHallucination_90,QCRI/Fanar-1-9B-Instruct,0.188313
+dev,historicHallucination_432,QCRI/Fanar-1-9B-Instruct,0.255052
+dev,islamicHallucination_843,QCRI/Fanar-1-9B-Instruct,0.674837
+dev,368,Deepseek_v3,0.504040
+dev,geographyHallucination_360,QCRI/Fanar-1-9B-Instruct,0.476005
+dev,648,GPT_o3,0.748445
+dev,historicHallucination_471,QCRI/Fanar-1-9B-Instruct,0.382604
+dev,754,Claude_Sonnet,0.753880
+dev,geographyHallucination_861,QCRI/Fanar-1-9B-Instruct,0.481557
+dev,762,Deepseek_v3,0.403034
+dev,islamicHallucination_794,QCRI/Fanar-1-9B-Instruct,0.692856
+dev,geographyHallucination_716,QCRI/Fanar-1-9B-Instruct,0.370923
+dev,islamicHallucination_773,QCRI/Fanar-1-9B-Instruct,0.514965
+dev,79,Deepseek_v3,0.830530
+dev,262,Fanar,0.509023
+dev,ScienceHallucination_952,QCRI/Fanar-1-9B-Instruct,0.219143
+dev,historicHallucination_449,QCRI/Fanar-1-9B-Instruct,0.333190
+dev,historicHallucination_514,QCRI/Fanar-1-9B-Instruct,0.565363
+dev,historicHallucination_556,QCRI/Fanar-1-9B-Instruct,0.415549
+dev,geographyHallucination_17,QCRI/Fanar-1-9B-Instruct,0.274273
+dev,ScienceHallucination_822,QCRI/Fanar-1-9B-Instruct,0.348440
+dev,geographyHallucination_571,QCRI/Fanar-1-9B-Instruct,0.445841
+dev,geographyHallucination_394,QCRI/Fanar-1-9B-Instruct,0.395990
+dev,68,Claude_Sonnet,0.465878
+dev,798,GPT_o3,0.732895
+dev,geographyHallucination_372,QCRI/Fanar-1-9B-Instruct,0.151001
+dev,ScienceHallucination_811,QCRI/Fanar-1-9B-Instruct,0.205766
+dev,historicHallucination_508,QCRI/Fanar-1-9B-Instruct,0.589472
+dev,islamicHallucination_129,QCRI/Fanar-1-9B-Instruct,0.409751
+dev,356,Claude_Sonnet,0.320378
+dev,380,Deepseek_v3,0.511333
+dev,geographyHallucination_228,QCRI/Fanar-1-9B-Instruct,0.227702
+dev,698,GPT_o3,0.746332
+dev,638,Fanar,0.663313
+dev,72,Deepseek_v3,0.729078
+dev,islamic_general_963,QCRI/Fanar-1-9B-Instruct,0.367127
+dev,199,GPT_o3,0.629198
+dev,islamic_general_980,QCRI/Fanar-1-9B-Instruct,0.617072
+dev,229,Claude_Sonnet,0.682583
+dev,ScienceHallucination_897,QCRI/Fanar-1-9B-Instruct,0.546751
+dev,ScienceHallucination_906,QCRI/Fanar-1-9B-Instruct,0.310262
+dev,historicHallucination_569,QCRI/Fanar-1-9B-Instruct,0.426745
+dev,599,Fanar,0.713931
+dev,geographyHallucination_373,QCRI/Fanar-1-9B-Instruct,0.177671
+dev,islamicHallucination_80,QCRI/Fanar-1-9B-Instruct,0.449746
+dev,102,Deepseek_v3,0.808003
+dev,ScienceHallucination_828,QCRI/Fanar-1-9B-Instruct,0.686404
+dev,141,Allam,0.734271
+dev,historicHallucination_575,QCRI/Fanar-1-9B-Instruct,0.335293
+dev,islamicHallucination_38,QCRI/Fanar-1-9B-Instruct,0.461409
+dev,797,GPT_o3,0.715674
+dev,islamic_general_965,QCRI/Fanar-1-9B-Instruct,0.316921
+dev,ScienceHallucination_985,QCRI/Fanar-1-9B-Instruct,0.560414
+dev,historicHallucination_455,QCRI/Fanar-1-9B-Instruct,0.612563
+dev,343,Deepseek_v3,0.486435
+dev,ScienceHallucination_998,QCRI/Fanar-1-9B-Instruct,0.268389
+dev,islamicHallucination_756,QCRI/Fanar-1-9B-Instruct,0.789327
+dev,historicHallucination_457,QCRI/Fanar-1-9B-Instruct,0.217738
+dev,261,Allam,0.592760
+dev,historicHallucination_564,QCRI/Fanar-1-9B-Instruct,0.456878
+dev,historicHallucination_510,QCRI/Fanar-1-9B-Instruct,0.319963
+dev,islamicHallucination_771,QCRI/Fanar-1-9B-Instruct,0.787651
+dev,geographyHallucination_312,QCRI/Fanar-1-9B-Instruct,0.260551
+dev,islamicHallucination_862,QCRI/Fanar-1-9B-Instruct,0.677082
+dev,geographyHallucination_443,QCRI/Fanar-1-9B-Instruct,0.348502
+dev,72,Claude_Sonnet,0.456278
+dev,599,Claude_Sonnet,0.568386
+dev,islamicHallucination_782,QCRI/Fanar-1-9B-Instruct,0.705695
+dev,ScienceHallucination_893,QCRI/Fanar-1-9B-Instruct,0.526803
+dev,geographyHallucination_727,QCRI/Fanar-1-9B-Instruct,0.574393
+dev,geographyHallucination_212,QCRI/Fanar-1-9B-Instruct,0.111628
+dev,716,Fanar,0.612229
+dev,geographyHallucination_779,QCRI/Fanar-1-9B-Instruct,0.434052
+dev,ScienceHallucination_928,QCRI/Fanar-1-9B-Instruct,0.295431
+dev,geographyHallucination_197,QCRI/Fanar-1-9B-Instruct,0.287595
+dev,192,Claude_Sonnet,0.350062
+dev,ScienceHallucination_805,QCRI/Fanar-1-9B-Instruct,0.440768
+dev,262,GPT_o3,0.514388
+dev,ScienceHallucination_953,QCRI/Fanar-1-9B-Instruct,0.196612
+dev,geographyHallucination_762,QCRI/Fanar-1-9B-Instruct,0.567226
+dev,ScienceHallucination_983,QCRI/Fanar-1-9B-Instruct,0.375730
+dev,geographyHallucination_578,QCRI/Fanar-1-9B-Instruct,0.330190
+dev,216,Allam,0.588706
+dev,294,Fanar,0.666435
+dev,ScienceHallucination_851,QCRI/Fanar-1-9B-Instruct,0.295852
+dev,84,GPT_o3,0.695631
+dev,716,Allam,0.388904
+dev,103,Allam,0.677638
+dev,historicHallucination_571,QCRI/Fanar-1-9B-Instruct,0.264256
+dev,47,GPT_o3,0.747949
+dev,islamicHallucination_759,QCRI/Fanar-1-9B-Instruct,0.787316
+dev,geographyHallucination_287,QCRI/Fanar-1-9B-Instruct,0.305721
+dev,225,Claude_Sonnet,0.694542
+dev,geographyHallucination_70,QCRI/Fanar-1-9B-Instruct,0.577460
+dev,islamicHallucination_81,QCRI/Fanar-1-9B-Instruct,0.386181
+dev,geographyHallucination_547,QCRI/Fanar-1-9B-Instruct,0.517279
+dev,17,GPT_o3,0.506005
+dev,historicHallucination_541,QCRI/Fanar-1-9B-Instruct,0.632690
+dev,102,GPT_o3,0.735075
+dev,islamic_general_974,QCRI/Fanar-1-9B-Instruct,0.578146
+dev,geographyHallucination_715,QCRI/Fanar-1-9B-Instruct,0.617422
+dev,655,Deepseek_v3,0.781777
+dev,islamic_general_971,QCRI/Fanar-1-9B-Instruct,0.601674
+dev,218,Deepseek_v3,0.520354
+dev,islamicHallucination_818,QCRI/Fanar-1-9B-Instruct,0.708468
+dev,historicHallucination_600,QCRI/Fanar-1-9B-Instruct,0.768573
+dev,islamicHallucination_808,QCRI/Fanar-1-9B-Instruct,0.481957
+dev,islamicHallucination_798,QCRI/Fanar-1-9B-Instruct,0.559311
+dev,37,Claude_Sonnet,0.494602
+dev,historicHallucination_411,QCRI/Fanar-1-9B-Instruct,0.758539
+dev,historicHallucination_548,QCRI/Fanar-1-9B-Instruct,0.337167
+dev,islamicHallucination_854,QCRI/Fanar-1-9B-Instruct,0.453251
+dev,336,GPT_o3,0.456386
+dev,17,Claude_Sonnet,0.394678
+dev,islamicHallucination_856,QCRI/Fanar-1-9B-Instruct,0.727936
+dev,13,Fanar,0.510924
+dev,ScienceHallucination_886,QCRI/Fanar-1-9B-Instruct,0.321015
+dev,ScienceHallucination_936,QCRI/Fanar-1-9B-Instruct,0.203168
+dev,islamicHallucination_860,QCRI/Fanar-1-9B-Instruct,0.766119
+dev,ScienceHallucination_934,QCRI/Fanar-1-9B-Instruct,0.549785
+dev,historicHallucination_536,QCRI/Fanar-1-9B-Instruct,0.203945
+dev,islamicHallucination_821,QCRI/Fanar-1-9B-Instruct,0.750922
+dev,islamicHallucination_1292,QCRI/Fanar-1-9B-Instruct,0.601199
+dev,ScienceHallucination_949,QCRI/Fanar-1-9B-Instruct,0.341196
+dev,geographyHallucination_441,QCRI/Fanar-1-9B-Instruct,0.384962
+dev,geographyHallucination_135,QCRI/Fanar-1-9B-Instruct,0.403164
+dev,historicHallucination_559,QCRI/Fanar-1-9B-Instruct,0.255595
+dev,islamic_general_981,QCRI/Fanar-1-9B-Instruct,0.272898
+dev,535,Deepseek_v3,0.649483
+dev,617,Fanar,0.752741
+dev,geographyHallucination_333,QCRI/Fanar-1-9B-Instruct,0.548985
+dev,429,Deepseek_v3,0.570492
+dev,13,GPT_o3,0.670840
+dev,99,Deepseek_v3,0.659859
+dev,historicHallucination_497,QCRI/Fanar-1-9B-Instruct,0.482244
+dev,islamicHallucination_858,QCRI/Fanar-1-9B-Instruct,0.776826
+dev,79,Allam,0.830530
+dev,516,Deepseek_v3,0.616341
+dev,ScienceHallucination_839,QCRI/Fanar-1-9B-Instruct,0.510688
+dev,historicHallucination_557,QCRI/Fanar-1-9B-Instruct,0.481499
+dev,261,Fanar,0.681867
+dev,516,GPT_o3,0.752623
+dev,geographyHallucination_332,QCRI/Fanar-1-9B-Instruct,0.448940
+dev,islamicHallucination_820,QCRI/Fanar-1-9B-Instruct,0.608449
+dev,ScienceHallucination_943,QCRI/Fanar-1-9B-Instruct,0.226143
+dev,islamicHallucination_1004,QCRI/Fanar-1-9B-Instruct,0.437646
+dev,ScienceHallucination_820,QCRI/Fanar-1-9B-Instruct,0.574276
+dev,516,Allam,0.602061
+dev,141,GPT_o3,0.709290
+dev,ScienceHallucination_881,QCRI/Fanar-1-9B-Instruct,0.604964
+dev,islamic_general_977,QCRI/Fanar-1-9B-Instruct,0.436789
+dev,574,Deepseek_v3,0.644278
+dev,541,Deepseek_v3,0.613341
+dev,294,GPT_o3,0.678402
+dev,geographyHallucination_766,QCRI/Fanar-1-9B-Instruct,0.463180
+dev,ScienceHallucination_999,QCRI/Fanar-1-9B-Instruct,0.423203
+dev,258,Deepseek_v3,0.435690
+dev,historicHallucination_579,QCRI/Fanar-1-9B-Instruct,0.607099
+dev,640,Claude_Sonnet,0.274372
+dev,192,Deepseek_v3,0.371712
+dev,345,Claude_Sonnet,0.615711
+dev,islamicHallucination_806,QCRI/Fanar-1-9B-Instruct,0.703347
+dev,ScienceHallucination_973,QCRI/Fanar-1-9B-Instruct,0.462841
+dev,579,Allam,0.794066
+dev,ScienceHallucination_835,QCRI/Fanar-1-9B-Instruct,0.244695
+dev,157,GPT_o3,0.750358
+dev,historicHallucination_489,QCRI/Fanar-1-9B-Instruct,0.481970
+dev,714,Deepseek_v3,0.461164
+dev,islamicHallucination_943,QCRI/Fanar-1-9B-Instruct,0.536399
+dev,512,Fanar,0.783337
+dev,ScienceHallucination_926,QCRI/Fanar-1-9B-Instruct,0.562499
+dev,geographyHallucination_635,QCRI/Fanar-1-9B-Instruct,0.560937
+dev,geographyHallucination_51,QCRI/Fanar-1-9B-Instruct,0.445274
+dev,islamicHallucination_802,QCRI/Fanar-1-9B-Instruct,0.524962
+dev,islamicHallucination_797,QCRI/Fanar-1-9B-Instruct,0.693440
+dev,429,Fanar,0.677180
+dev,698,Claude_Sonnet,0.742954
+dev,478,Allam,0.658435
+dev,islamicHallucination_778,QCRI/Fanar-1-9B-Instruct,0.691959
+dev,islamicHallucination_839,QCRI/Fanar-1-9B-Instruct,0.539329
+dev,islamicHallucination_851,QCRI/Fanar-1-9B-Instruct,0.703756
+dev,historicHallucination_460,QCRI/Fanar-1-9B-Instruct,0.549005
+dev,218,Claude_Sonnet,0.321257
+dev,696,Deepseek_v3,0.642056
+dev,784,Fanar,0.789368
+dev,26,Fanar,0.794011
+dev,geographyHallucination_593,QCRI/Fanar-1-9B-Instruct,0.486436
+dev,ScienceHallucination_809,QCRI/Fanar-1-9B-Instruct,0.544084
+dev,islamicHallucination_845,QCRI/Fanar-1-9B-Instruct,0.772372
+dev,ScienceHallucination_979,QCRI/Fanar-1-9B-Instruct,0.233370
+dev,66,GPT_o3,0.655717
+dev,ScienceHallucination_945,QCRI/Fanar-1-9B-Instruct,0.382269
+dev,113,Claude_Sonnet,0.395809
+dev,635,Allam,0.604325
+dev,648,Claude_Sonnet,0.295499
+dev,geographyHallucination_89,QCRI/Fanar-1-9B-Instruct,0.357389
+dev,geographyHallucination_982,QCRI/Fanar-1-9B-Instruct,0.188042
+dev,ScienceHallucination_861,QCRI/Fanar-1-9B-Instruct,0.306976
+dev,islamicHallucination_840,QCRI/Fanar-1-9B-Instruct,0.778821
+dev,ScienceHallucination_833,QCRI/Fanar-1-9B-Instruct,0.759373
+dev,461,Fanar,0.663141
+dev,304,Fanar,0.678717
+dev,historicHallucination_484,QCRI/Fanar-1-9B-Instruct,0.716813
+dev,historicHallucination_530,QCRI/Fanar-1-9B-Instruct,0.420445
+dev,geographyHallucination_942,QCRI/Fanar-1-9B-Instruct,0.675052
+dev,513,Fanar,0.728879
+dev,historicHallucination_572,QCRI/Fanar-1-9B-Instruct,0.385582
+dev,ScienceHallucination_982,QCRI/Fanar-1-9B-Instruct,0.298642
+dev,islamicHallucination_772,QCRI/Fanar-1-9B-Instruct,0.695022
+dev,geographyHallucination_222,QCRI/Fanar-1-9B-Instruct,0.570337
+dev,geographyHallucination_208,QCRI/Fanar-1-9B-Instruct,0.099301
+dev,446,Allam,0.686272
+dev,574,GPT_o3,0.773164
+dev,islamicHallucination_844,QCRI/Fanar-1-9B-Instruct,0.449724
+dev,islamic_general_955,QCRI/Fanar-1-9B-Instruct,0.688867
+dev,historicHallucination_539,QCRI/Fanar-1-9B-Instruct,0.613173
+dev,islamicHallucination_804,QCRI/Fanar-1-9B-Instruct,0.734043
+dev,427,Deepseek_v3,0.530087
+dev,ScienceHallucination_829,QCRI/Fanar-1-9B-Instruct,0.531213
+dev,historicHallucination_542,QCRI/Fanar-1-9B-Instruct,0.311783
+dev,583,Fanar,0.779954
+dev,ScienceHallucination_991,QCRI/Fanar-1-9B-Instruct,0.244742
+dev,geographyHallucination_431,QCRI/Fanar-1-9B-Instruct,0.332450
+dev,historicHallucination_540,QCRI/Fanar-1-9B-Instruct,0.534919
+dev,696,Claude_Sonnet,0.719411
+dev,304,GPT_o3,0.724590
+dev,islamicHallucination_96,QCRI/Fanar-1-9B-Instruct,0.692116
+dev,ScienceHallucination_853,QCRI/Fanar-1-9B-Instruct,0.635530
+dev,islamicHallucination_786,QCRI/Fanar-1-9B-Instruct,0.630184
+dev,islamicHallucination_835,QCRI/Fanar-1-9B-Instruct,0.647394
+dev,635,Fanar,0.600569
+dev,islamicHallucination_837,QCRI/Fanar-1-9B-Instruct,0.725207
+dev,ScienceHallucination_951,QCRI/Fanar-1-9B-Instruct,0.335938
+dev,ScienceHallucination_997,QCRI/Fanar-1-9B-Instruct,0.462550
+dev,geographyHallucination_648,QCRI/Fanar-1-9B-Instruct,0.654401
+dev,72,Allam,0.735922
+dev,261,Claude_Sonnet,0.301646
+dev,218,GPT_o3,0.628052
+dev,geographyHallucination_180,QCRI/Fanar-1-9B-Instruct,0.446453
+dev,geographyHallucination_188,QCRI/Fanar-1-9B-Instruct,0.401794
+dev,402,GPT_o3,0.623040
+dev,ScienceHallucination_838,QCRI/Fanar-1-9B-Instruct,0.302157
+dev,ScienceHallucination_978,QCRI/Fanar-1-9B-Instruct,0.620122
+dev,geographyHallucination_470,QCRI/Fanar-1-9B-Instruct,0.500287
+dev,345,Allam,0.780894
+dev,17,Deepseek_v3,0.327652
+dev,geographyHallucination_5,QCRI/Fanar-1-9B-Instruct,0.596499
+dev,geographyHallucination_553,QCRI/Fanar-1-9B-Instruct,0.441640
+dev,islamicHallucination_833,QCRI/Fanar-1-9B-Instruct,0.711080
+dev,ScienceHallucination_832,QCRI/Fanar-1-9B-Instruct,0.146196
+dev,geographyHallucination_567,QCRI/Fanar-1-9B-Instruct,0.454413
+dev,322,Claude_Sonnet,0.300856
+dev,ScienceHallucination_825,QCRI/Fanar-1-9B-Instruct,0.207325
+dev,historicHallucination_440,QCRI/Fanar-1-9B-Instruct,0.386983
+dev,historicHallucination_431,QCRI/Fanar-1-9B-Instruct,0.505660
+dev,islamicHallucination_754,QCRI/Fanar-1-9B-Instruct,0.697358
+dev,geographyHallucination_402,QCRI/Fanar-1-9B-Instruct,0.549734
+dev,113,GPT_o3,0.496377
+dev,historicHallucination_537,QCRI/Fanar-1-9B-Instruct,0.482510
+dev,islamicHallucination_822,QCRI/Fanar-1-9B-Instruct,0.785860
+dev,466,GPT_o3,0.535271
+dev,336,Claude_Sonnet,0.273169
+dev,211,GPT_o3,0.784653
+dev,574,Fanar,0.737033
+dev,815,Allam,0.413941
+dev,518,Allam,0.672188
+dev,historicHallucination_404,QCRI/Fanar-1-9B-Instruct,0.549757
+dev,historicHallucination_512,QCRI/Fanar-1-9B-Instruct,0.310619
+dev,geographyHallucination_621,QCRI/Fanar-1-9B-Instruct,0.470025
+dev,518,Claude_Sonnet,0.570589
+dev,434,GPT_o3,0.690293
+dev,349,Fanar,0.814663
+dev,99,Fanar,0.644406
+dev,islamic_general_976,QCRI/Fanar-1-9B-Instruct,0.347314
+dev,402,Fanar,0.741766
+dev,ScienceHallucination_885,QCRI/Fanar-1-9B-Instruct,0.337346
+dev,islamicHallucination_826,QCRI/Fanar-1-9B-Instruct,0.775659
+dev,403,Deepseek_v3,0.472207
+dev,islamicHallucination_831,QCRI/Fanar-1-9B-Instruct,0.313913
+dev,798,Allam,0.618600
+dev,31,Allam,0.497432
+dev,historicHallucination_406,QCRI/Fanar-1-9B-Instruct,0.774177
+dev,historicHallucination_501,QCRI/Fanar-1-9B-Instruct,0.438403
+dev,ScienceHallucination_824,QCRI/Fanar-1-9B-Instruct,0.542640
+dev,606,Deepseek_v3,0.555230
+dev,ScienceHallucination_996,QCRI/Fanar-1-9B-Instruct,0.388781
+dev,258,GPT_o3,0.556849
+dev,66,Fanar,0.355639
+dev,ScienceHallucination_823,QCRI/Fanar-1-9B-Instruct,0.293432
+dev,240,GPT_o3,0.610047
+dev,568,Claude_Sonnet,0.624181
+dev,466,Claude_Sonnet,0.242235
+dev,ScienceHallucination_989,QCRI/Fanar-1-9B-Instruct,0.261706
+dev,islamicHallucination_99,QCRI/Fanar-1-9B-Instruct,0.478823
+dev,ScienceHallucination_877,QCRI/Fanar-1-9B-Instruct,0.455438
+dev,geographyHallucination_639,QCRI/Fanar-1-9B-Instruct,0.498407
+dev,geographyHallucination_303,QCRI/Fanar-1-9B-Instruct,0.632306
+dev,ScienceHallucination_922,QCRI/Fanar-1-9B-Instruct,0.505680
+dev,historicHallucination_467,QCRI/Fanar-1-9B-Instruct,0.496971
+dev,583,Allam,0.760823
+dev,historicHallucination_468,QCRI/Fanar-1-9B-Instruct,0.427624
+dev,648,Deepseek_v3,0.369431
+dev,islamicHallucination_83,QCRI/Fanar-1-9B-Instruct,0.619390
+dev,historicHallucination_413,QCRI/Fanar-1-9B-Instruct,0.630245
+dev,744,Claude_Sonnet,0.805199
+dev,geographyHallucination_94,QCRI/Fanar-1-9B-Instruct,0.339455
+dev,islamicHallucination_811,QCRI/Fanar-1-9B-Instruct,0.629785
+dev,ScienceHallucination_954,QCRI/Fanar-1-9B-Instruct,0.761436
+dev,157,Fanar,0.707448
+dev,599,Deepseek_v3,0.704055
+dev,geographyHallucination_998,QCRI/Fanar-1-9B-Instruct,0.617047
+dev,606,Allam,0.578098
+dev,geographyHallucination_852,QCRI/Fanar-1-9B-Instruct,0.471263
+dev,698,Fanar,0.790111
+dev,ScienceHallucination_890,QCRI/Fanar-1-9B-Instruct,0.205039
+dev,geographyHallucination_550,QCRI/Fanar-1-9B-Instruct,0.614368
+dev,583,Claude_Sonnet,0.574415
+dev,655,GPT_o3,0.756247
+dev,583,GPT_o3,0.704976
+dev,geographyHallucination_968,QCRI/Fanar-1-9B-Instruct,0.386088
+dev,518,GPT_o3,0.680844
+dev,islamicHallucination_785,QCRI/Fanar-1-9B-Instruct,0.686753
+dev,ScienceHallucination_913,QCRI/Fanar-1-9B-Instruct,0.580862
+dev,islamic_general_962,QCRI/Fanar-1-9B-Instruct,0.540819
+dev,islamicHallucination_29,QCRI/Fanar-1-9B-Instruct,0.473200
+dev,635,Claude_Sonnet,0.263695
+dev,218,Allam,0.370950
+dev,historicHallucination_403,QCRI/Fanar-1-9B-Instruct,0.267830
+dev,historicHallucination_407,QCRI/Fanar-1-9B-Instruct,0.387171
+dev,islamic_general_970,QCRI/Fanar-1-9B-Instruct,0.642321
+dev,islamicHallucination_823,QCRI/Fanar-1-9B-Instruct,0.613890
+dev,516,Claude_Sonnet,0.443853
+dev,13,Claude_Sonnet,0.638927
+dev,ScienceHallucination_981,QCRI/Fanar-1-9B-Instruct,0.668082
+dev,geographyHallucination_537,QCRI/Fanar-1-9B-Instruct,0.384998
+dev,345,GPT_o3,0.856821
+dev,islamicHallucination_87,QCRI/Fanar-1-9B-Instruct,0.570602
+dev,ScienceHallucination_935,QCRI/Fanar-1-9B-Instruct,0.139626
+dev,geographyHallucination_959,QCRI/Fanar-1-9B-Instruct,0.486872
+dev,historicHallucination_428,QCRI/Fanar-1-9B-Instruct,0.382575
+dev,102,Fanar,0.818776
+dev,744,Fanar,0.804995
+dev,ScienceHallucination_914,QCRI/Fanar-1-9B-Instruct,0.608528
+dev,ScienceHallucination_923,QCRI/Fanar-1-9B-Instruct,0.560042
+dev,192,GPT_o3,0.666310
+dev,240,Deepseek_v3,0.330366
+dev,ScienceHallucination_970,QCRI/Fanar-1-9B-Instruct,0.267786
+dev,84,Deepseek_v3,0.592964
+dev,778,Claude_Sonnet,0.548745
+dev,islamicHallucination_866,QCRI/Fanar-1-9B-Instruct,0.507725
+dev,554,Fanar,0.666075
+dev,568,Deepseek_v3,0.595433
+dev,islamicHallucination_768,QCRI/Fanar-1-9B-Instruct,0.651752
+dev,islamicHallucination_803,QCRI/Fanar-1-9B-Instruct,0.705940
+dev,historicHallucination_426,QCRI/Fanar-1-9B-Instruct,0.524898
+dev,islamicHallucination_848,QCRI/Fanar-1-9B-Instruct,0.682123
+dev,ScienceHallucination_929,QCRI/Fanar-1-9B-Instruct,0.714448
+dev,historicHallucination_448,QCRI/Fanar-1-9B-Instruct,0.432252
+dev,islamicHallucination_830,QCRI/Fanar-1-9B-Instruct,0.784914
+dev,historicHallucination_507,QCRI/Fanar-1-9B-Instruct,0.432045
+dev,225,GPT_o3,0.589645
+dev,historicHallucination_456,QCRI/Fanar-1-9B-Instruct,0.344695
+dev,geographyHallucination_841,QCRI/Fanar-1-9B-Instruct,0.506097
+dev,islamicHallucination_85,QCRI/Fanar-1-9B-Instruct,0.458417
+dev,historicHallucination_521,QCRI/Fanar-1-9B-Instruct,0.366456
+dev,84,Allam,0.404510
+dev,ScienceHallucination_958,QCRI/Fanar-1-9B-Instruct,0.470593
+dev,historicHallucination_473,QCRI/Fanar-1-9B-Instruct,0.556457
+dev,13,Deepseek_v3,0.743378
+dev,historicHallucination_446,QCRI/Fanar-1-9B-Instruct,0.414570
+dev,335,Fanar,0.751315
+dev,geographyHallucination_521,QCRI/Fanar-1-9B-Instruct,0.336071
+dev,geographyHallucination_641,QCRI/Fanar-1-9B-Instruct,0.371099
+dev,211,Deepseek_v3,0.751469
+dev,ScienceHallucination_865,QCRI/Fanar-1-9B-Instruct,0.511579
+dev,240,Claude_Sonnet,0.355630
+dev,513,Claude_Sonnet,0.588711
+dev,ScienceHallucination_990,QCRI/Fanar-1-9B-Instruct,0.472013
+dev,historicHallucination_461,QCRI/Fanar-1-9B-Instruct,0.348334
+dev,historicHallucination_493,QCRI/Fanar-1-9B-Instruct,0.734760
+dev,ScienceHallucination_932,QCRI/Fanar-1-9B-Instruct,0.258694
+dev,historicHallucination_595,QCRI/Fanar-1-9B-Instruct,0.644050
+dev,islamicHallucination_792,QCRI/Fanar-1-9B-Instruct,0.795477
+dev,islamic_general_959,QCRI/Fanar-1-9B-Instruct,0.602411
+dev,ScienceHallucination_919,QCRI/Fanar-1-9B-Instruct,0.702444
+dev,geographyHallucination_893,QCRI/Fanar-1-9B-Instruct,0.512201
+dev,ScienceHallucination_984,QCRI/Fanar-1-9B-Instruct,0.606027
+dev,historicHallucination_583,QCRI/Fanar-1-9B-Instruct,0.394714
+dev,historicHallucination_511,QCRI/Fanar-1-9B-Instruct,0.203401
+dev,37,Fanar,0.624303
+dev,geographyHallucination_183,QCRI/Fanar-1-9B-Instruct,0.157331
+dev,islamicHallucination_76,QCRI/Fanar-1-9B-Instruct,0.624570
+dev,493,Deepseek_v3,0.558336
+dev,240,Fanar,0.471409
+dev,geographyHallucination_568,QCRI/Fanar-1-9B-Instruct,0.515241
+dev,geographyHallucination_146,QCRI/Fanar-1-9B-Instruct,0.303525
+dev,583,Deepseek_v3,0.581685
+dev,ScienceHallucination_972,QCRI/Fanar-1-9B-Instruct,0.349225
+dev,historicHallucination_584,QCRI/Fanar-1-9B-Instruct,0.788242
+dev,historicHallucination_538,QCRI/Fanar-1-9B-Instruct,0.244644
+dev,geographyHallucination_714,QCRI/Fanar-1-9B-Instruct,0.485776
+dev,historicHallucination_481,QCRI/Fanar-1-9B-Instruct,0.348981
+dev,638,Allam,0.690903
+dev,ScienceHallucination_941,QCRI/Fanar-1-9B-Instruct,0.442364
+dev,427,Allam,0.480535
+dev,ScienceHallucination_880,QCRI/Fanar-1-9B-Instruct,0.381297
+dev,historicHallucination_566,QCRI/Fanar-1-9B-Instruct,0.579375
+dev,islamicHallucination_760,QCRI/Fanar-1-9B-Instruct,0.668455
+dev,islamicHallucination_819,QCRI/Fanar-1-9B-Instruct,0.771672
+dev,141,Fanar,0.757205
+dev,ScienceHallucination_967,QCRI/Fanar-1-9B-Instruct,0.342394
+dev,islamicHallucination_846,QCRI/Fanar-1-9B-Instruct,0.502756
+dev,historicHallucination_498,QCRI/Fanar-1-9B-Instruct,0.518131
+dev,587,Claude_Sonnet,0.466007
+dev,geographyHallucination_896,QCRI/Fanar-1-9B-Instruct,0.413017
+dev,229,GPT_o3,0.792932
+dev,113,Allam,0.512873
+dev,797,Fanar,0.687657
+dev,606,GPT_o3,0.508703
+dev,616,Claude_Sonnet,0.430950
+dev,islamicHallucination_814,QCRI/Fanar-1-9B-Instruct,0.731202
+dev,434,Claude_Sonnet,0.713820
+dev,islamicHallucination_887,QCRI/Fanar-1-9B-Instruct,0.597410
+dev,islamicHallucination_747,QCRI/Fanar-1-9B-Instruct,0.710876
+dev,243,Deepseek_v3,0.442233
+dev,47,Deepseek_v3,0.516765
+dev,islamicHallucination_817,QCRI/Fanar-1-9B-Instruct,0.712523
+dev,177,Fanar,0.804767
+dev,403,GPT_o3,0.625961
+dev,islamicHallucination_761,QCRI/Fanar-1-9B-Instruct,0.540343
+dev,113,Deepseek_v3,0.297267
+dev,616,GPT_o3,0.662682
+dev,historicHallucination_472,QCRI/Fanar-1-9B-Instruct,0.513151
+dev,historicHallucination_495,QCRI/Fanar-1-9B-Instruct,0.409986
+dev,434,Allam,0.755759
+dev,historicHallucination_434,QCRI/Fanar-1-9B-Instruct,0.515290
+dev,177,Allam,0.804767
+dev,ScienceHallucination_848,QCRI/Fanar-1-9B-Instruct,0.641111
+dev,ScienceHallucination_845,QCRI/Fanar-1-9B-Instruct,0.316947
+dev,261,Deepseek_v3,0.451429
+dev,741,Deepseek_v3,0.837670
+dev,geographyHallucination_806,QCRI/Fanar-1-9B-Instruct,0.383505
+dev,historicHallucination_478,QCRI/Fanar-1-9B-Instruct,0.309695
+dev,historicHallucination_485,QCRI/Fanar-1-9B-Instruct,0.710795
+dev,579,Fanar,0.745295
+dev,historicHallucination_483,QCRI/Fanar-1-9B-Instruct,0.365794
+dev,ScienceHallucination_857,QCRI/Fanar-1-9B-Instruct,0.626369
+dev,446,GPT_o3,0.706713
+dev,93,GPT_o3,0.759654
+dev,ScienceHallucination_836,QCRI/Fanar-1-9B-Instruct,0.476347
+dev,345,Fanar,0.776366
+dev,368,GPT_o3,0.707296
+dev,ScienceHallucination_804,QCRI/Fanar-1-9B-Instruct,0.599223
+dev,541,Fanar,0.713763
+dev,geographyHallucination_213,QCRI/Fanar-1-9B-Instruct,0.382415
+dev,geographyHallucination_752,QCRI/Fanar-1-9B-Instruct,0.467385
+dev,historicHallucination_505,QCRI/Fanar-1-9B-Instruct,0.430342
+dev,geographyHallucination_408,QCRI/Fanar-1-9B-Instruct,0.457009
+dev,geographyHallucination_398,QCRI/Fanar-1-9B-Instruct,0.397912
+dev,historicHallucination_463,QCRI/Fanar-1-9B-Instruct,0.414069
+dev,islamicHallucination_793,QCRI/Fanar-1-9B-Instruct,0.726536
+dev,geographyHallucination_838,QCRI/Fanar-1-9B-Instruct,0.455524
+dev,islamicHallucination_750,QCRI/Fanar-1-9B-Instruct,0.525191
+dev,islamicHallucination_95,QCRI/Fanar-1-9B-Instruct,0.553361
+dev,historicHallucination_546,QCRI/Fanar-1-9B-Instruct,0.541978
+dev,655,Fanar,0.800590
+dev,islamicHallucination_1289,QCRI/Fanar-1-9B-Instruct,0.389327
+dev,historicHallucination_519,QCRI/Fanar-1-9B-Instruct,0.359142
+dev,240,Allam,0.639560
+dev,islamicHallucination_762,QCRI/Fanar-1-9B-Instruct,0.512129
+dev,744,Deepseek_v3,0.738489
+dev,historicHallucination_410,QCRI/Fanar-1-9B-Instruct,0.364553
+dev,ScienceHallucination_849,QCRI/Fanar-1-9B-Instruct,0.424681
+dev,islamicHallucination_199,QCRI/Fanar-1-9B-Instruct,0.698270
+dev,ScienceHallucination_993,QCRI/Fanar-1-9B-Instruct,0.627421
+dev,islamicHallucination_894,QCRI/Fanar-1-9B-Instruct,0.584796
+dev,geographyHallucination_399,QCRI/Fanar-1-9B-Instruct,0.366999
+dev,380,Fanar,0.531807
+dev,ScienceHallucination_957,QCRI/Fanar-1-9B-Instruct,0.305949
+dev,ScienceHallucination_860,QCRI/Fanar-1-9B-Instruct,0.567809
+dev,638,Deepseek_v3,0.442329
+dev,historicHallucination_545,QCRI/Fanar-1-9B-Instruct,0.413889
+dev,ScienceHallucination_901,QCRI/Fanar-1-9B-Instruct,0.545458
+dev,640,Allam,0.746604
+dev,ScienceHallucination_939,QCRI/Fanar-1-9B-Instruct,0.445620
+dev,historicHallucination_578,QCRI/Fanar-1-9B-Instruct,0.706568
+dev,744,GPT_o3,0.783245
+dev,26,Claude_Sonnet,0.438602
+dev,geographyHallucination_964,QCRI/Fanar-1-9B-Instruct,0.558078
+dev,815,Fanar,0.631205
+dev,historicHallucination_408,QCRI/Fanar-1-9B-Instruct,0.305278
+dev,geographyHallucination_633,QCRI/Fanar-1-9B-Instruct,0.445093
+dev,362,Claude_Sonnet,0.362362
+dev,islamic_general_957,QCRI/Fanar-1-9B-Instruct,0.387220
+dev,islamicHallucination_841,QCRI/Fanar-1-9B-Instruct,0.784782
+dev,322,Deepseek_v3,0.332390
+dev,294,Claude_Sonnet,0.445364
+dev,islamicHallucination_770,QCRI/Fanar-1-9B-Instruct,0.794883
+dev,355,GPT_o3,0.539265
+dev,islamic_general_972,QCRI/Fanar-1-9B-Instruct,0.543647
+dev,189,Fanar,0.432760
+dev,362,Deepseek_v3,0.729722
+dev,773,Fanar,0.523939
+dev,ScienceHallucination_925,QCRI/Fanar-1-9B-Instruct,0.505544
+dev,762,GPT_o3,0.724643
+dev,535,Allam,0.705597
+dev,103,GPT_o3,0.658821
+dev,714,Claude_Sonnet,0.548485
+dev,ScienceHallucination_840,QCRI/Fanar-1-9B-Instruct,0.542957
+dev,ScienceHallucination_931,QCRI/Fanar-1-9B-Instruct,0.358917
+dev,541,GPT_o3,0.606168
+dev,islamicHallucination_98,QCRI/Fanar-1-9B-Instruct,0.354808
+dev,islamicHallucination_740,QCRI/Fanar-1-9B-Instruct,0.658498
+dev,535,Fanar,0.731814
+dev,islamicHallucination_84,QCRI/Fanar-1-9B-Instruct,0.475605
+dev,historicHallucination_480,QCRI/Fanar-1-9B-Instruct,0.379599
+dev,historicHallucination_549,QCRI/Fanar-1-9B-Instruct,0.647427
+dev,815,Claude_Sonnet,0.425915
+dev,335,Allam,0.677122
+dev,773,Allam,0.581981
+dev,historicHallucination_534,QCRI/Fanar-1-9B-Instruct,0.425668
+dev,199,Deepseek_v3,0.536977
+dev,ScienceHallucination_808,QCRI/Fanar-1-9B-Instruct,0.441737
+dev,geographyHallucination_840,QCRI/Fanar-1-9B-Instruct,0.334879
+dev,ScienceHallucination_907,QCRI/Fanar-1-9B-Instruct,0.632717
+dev,362,Allam,0.703334
+dev,ScienceHallucination_904,QCRI/Fanar-1-9B-Instruct,0.296490
+dev,geographyHallucination_16,QCRI/Fanar-1-9B-Instruct,0.150516
+dev,islamicHallucination_859,QCRI/Fanar-1-9B-Instruct,0.795278
+dev,islamicHallucination_165,QCRI/Fanar-1-9B-Instruct,0.640839
+dev,historicHallucination_401,QCRI/Fanar-1-9B-Instruct,0.329325
+dev,islamic_general_960,QCRI/Fanar-1-9B-Instruct,0.745702
+dev,696,GPT_o3,0.725001
+dev,ScienceHallucination_875,QCRI/Fanar-1-9B-Instruct,0.507644
+dev,513,GPT_o3,0.704210
+dev,192,Allam,0.614359
+dev,177,GPT_o3,0.799927
+dev,110,Claude_Sonnet,0.777757
+dev,geographyHallucination_437,QCRI/Fanar-1-9B-Instruct,0.704553
+dev,historicHallucination_573,QCRI/Fanar-1-9B-Instruct,0.515553
+dev,ScienceHallucination_850,QCRI/Fanar-1-9B-Instruct,0.447787
+dev,historicHallucination_526,QCRI/Fanar-1-9B-Instruct,0.509440
+dev,geographyHallucination_576,QCRI/Fanar-1-9B-Instruct,0.488725
+dev,ScienceHallucination_930,QCRI/Fanar-1-9B-Instruct,0.552256
+dev,historicHallucination_491,QCRI/Fanar-1-9B-Instruct,0.657868
+dev,754,Deepseek_v3,0.784101
+dev,historicHallucination_582,QCRI/Fanar-1-9B-Instruct,0.379934
+dev,geographyHallucination_748,QCRI/Fanar-1-9B-Instruct,0.414863
+dev,ScienceHallucination_814,QCRI/Fanar-1-9B-Instruct,0.539144
+dev,islamicHallucination_763,QCRI/Fanar-1-9B-Instruct,0.680901
+dev,historicHallucination_470,QCRI/Fanar-1-9B-Instruct,0.544678
+dev,historicHallucination_532,QCRI/Fanar-1-9B-Instruct,0.359415
+dev,islamicHallucination_812,QCRI/Fanar-1-9B-Instruct,0.802583
+dev,345,Deepseek_v3,0.622221
+dev,islamicHallucination_838,QCRI/Fanar-1-9B-Instruct,0.704944
+dev,778,Allam,0.785294
+dev,216,Claude_Sonnet,0.555305
+dev,ScienceHallucination_899,QCRI/Fanar-1-9B-Instruct,0.683500
+dev,geographyHallucination_668,QCRI/Fanar-1-9B-Instruct,0.127513
+dev,islamicHallucination_14,QCRI/Fanar-1-9B-Instruct,0.553330
+dev,ScienceHallucination_895,QCRI/Fanar-1-9B-Instruct,0.452192
+dev,655,Allam,0.722551
+dev,islamicHallucination_850,QCRI/Fanar-1-9B-Instruct,0.754234
+dev,ScienceHallucination_821,QCRI/Fanar-1-9B-Instruct,0.172980
+dev,historicHallucination_565,QCRI/Fanar-1-9B-Instruct,0.385313
+dev,historicHallucination_429,QCRI/Fanar-1-9B-Instruct,0.548685
+dev,ScienceHallucination_916,QCRI/Fanar-1-9B-Instruct,0.478833
+dev,historicHallucination_594,QCRI/Fanar-1-9B-Instruct,0.641629
+dev,616,Fanar,0.603176
+dev,461,Allam,0.669487
+dev,historicHallucination_570,QCRI/Fanar-1-9B-Instruct,0.553645
+dev,199,Claude_Sonnet,0.596216
+dev,geographyHallucination_53,QCRI/Fanar-1-9B-Instruct,0.398182
+dev,historicHallucination_574,QCRI/Fanar-1-9B-Instruct,0.428421
+dev,ScienceHallucination_918,QCRI/Fanar-1-9B-Instruct,0.419149
+dev,669,Claude_Sonnet,0.701576
+dev,446,Deepseek_v3,0.712904
+dev,ScienceHallucination_891,QCRI/Fanar-1-9B-Instruct,0.518694
+dev,historicHallucination_474,QCRI/Fanar-1-9B-Instruct,0.373098
+dev,478,Fanar,0.777040
+dev,ScienceHallucination_987,QCRI/Fanar-1-9B-Instruct,0.365884
+dev,geographyHallucination_709,QCRI/Fanar-1-9B-Instruct,0.581409
+dev,islamicHallucination_746,QCRI/Fanar-1-9B-Instruct,0.666955
+dev,geographyHallucination_615,QCRI/Fanar-1-9B-Instruct,0.318427
+dev,islamicHallucination_86,QCRI/Fanar-1-9B-Instruct,0.408317
+dev,historicHallucination_563,QCRI/Fanar-1-9B-Instruct,0.210249
+dev,historicHallucination_533,QCRI/Fanar-1-9B-Instruct,0.381359
+dev,189,GPT_o3,0.487001
+dev,778,Fanar,0.803760
+dev,434,Fanar,0.752378
+dev,historicHallucination_586,QCRI/Fanar-1-9B-Instruct,0.410301
+dev,historicHallucination_442,QCRI/Fanar-1-9B-Instruct,0.476028
+dev,geographyHallucination_955,QCRI/Fanar-1-9B-Instruct,0.510350
+dev,historicHallucination_509,QCRI/Fanar-1-9B-Instruct,0.359014
+dev,343,Allam,0.470798
+dev,ScienceHallucination_968,QCRI/Fanar-1-9B-Instruct,0.267993
+dev,geographyHallucination_950,QCRI/Fanar-1-9B-Instruct,0.427691
+dev,495,Claude_Sonnet,0.762986
+dev,744,Allam,0.788311
+dev,ScienceHallucination_883,QCRI/Fanar-1-9B-Instruct,0.530358
+dev,ScienceHallucination_868,QCRI/Fanar-1-9B-Instruct,0.565072
+dev,historicHallucination_425,QCRI/Fanar-1-9B-Instruct,0.251649
+dev,79,Claude_Sonnet,0.781095
+dev,geographyHallucination_811,QCRI/Fanar-1-9B-Instruct,0.524341
+dev,820,Allam,0.668121
+dev,493,GPT_o3,0.470488
+dev,islamic_general_966,QCRI/Fanar-1-9B-Instruct,0.500545
+dev,322,GPT_o3,0.439115
+dev,568,Fanar,0.711647
+dev,islamicHallucination_871,QCRI/Fanar-1-9B-Instruct,0.465364
+dev,geographyHallucination_476,QCRI/Fanar-1-9B-Instruct,0.570906
+dev,geographyHallucination_379,QCRI/Fanar-1-9B-Instruct,0.618986
+dev,ScienceHallucination_854,QCRI/Fanar-1-9B-Instruct,0.448346
+dev,islamicHallucination_776,QCRI/Fanar-1-9B-Instruct,0.739625
+dev,113,Fanar,0.446793
+dev,islamicHallucination_100,QCRI/Fanar-1-9B-Instruct,0.576149
+dev,ScienceHallucination_844,QCRI/Fanar-1-9B-Instruct,0.353384
+dev,islamicHallucination_1013,QCRI/Fanar-1-9B-Instruct,0.572737
+dev,99,GPT_o3,0.693068
+dev,historicHallucination_577,QCRI/Fanar-1-9B-Instruct,0.275055
+dev,historicHallucination_419,QCRI/Fanar-1-9B-Instruct,0.588787
+dev,554,GPT_o3,0.635529
+dev,37,Allam,0.617464
+dev,261,GPT_o3,0.698473
+dev,84,Fanar,0.676472
+dev,ScienceHallucination_995,QCRI/Fanar-1-9B-Instruct,0.199134
+dev,historicHallucination_462,QCRI/Fanar-1-9B-Instruct,0.356777
+dev,islamicHallucination_784,QCRI/Fanar-1-9B-Instruct,0.792872
+dev,695,Claude_Sonnet,0.520461
+dev,islamicHallucination_790,QCRI/Fanar-1-9B-Instruct,0.639312
+dev,335,Claude_Sonnet,0.635409
+dev,geographyHallucination_908,QCRI/Fanar-1-9B-Instruct,0.541911
+dev,islamic_general_968,QCRI/Fanar-1-9B-Instruct,0.482315
+dev,638,Claude_Sonnet,0.267444
+dev,historicHallucination_437,QCRI/Fanar-1-9B-Instruct,0.402185
+dev,geographyHallucination_994,QCRI/Fanar-1-9B-Instruct,0.552718
+dev,258,Fanar,0.551121
+dev,478,GPT_o3,0.663986
+dev,754,Fanar,0.844233
+dev,189,Allam,0.447561
+dev,ScienceHallucination_947,QCRI/Fanar-1-9B-Instruct,0.526796
+dev,616,Allam,0.538067
+dev,geographyHallucination_655,QCRI/Fanar-1-9B-Instruct,0.321754
+dev,geographyHallucination_28,QCRI/Fanar-1-9B-Instruct,0.152602
+dev,historicHallucination_592,QCRI/Fanar-1-9B-Instruct,0.716544
+dev,ScienceHallucination_856,QCRI/Fanar-1-9B-Instruct,0.535458
+dev,islamicHallucination_998,QCRI/Fanar-1-9B-Instruct,0.633205
+dev,geographyHallucination_151,QCRI/Fanar-1-9B-Instruct,0.354889
+dev,geographyHallucination_690,QCRI/Fanar-1-9B-Instruct,0.140158
+dev,784,GPT_o3,0.794783
+dev,geographyHallucination_249,QCRI/Fanar-1-9B-Instruct,0.281480
+dev,ScienceHallucination_819,QCRI/Fanar-1-9B-Instruct,0.526359
+dev,islamic_general_975,QCRI/Fanar-1-9B-Instruct,0.594589
+dev,ScienceHallucination_812,QCRI/Fanar-1-9B-Instruct,0.521618
+dev,historicHallucination_475,QCRI/Fanar-1-9B-Instruct,0.595491
+dev,669,Deepseek_v3,0.723163
+dev,350,Fanar,0.518800
+dev,ScienceHallucination_900,QCRI/Fanar-1-9B-Instruct,0.334452
+dev,229,Fanar,0.687755
+dev,geographyHallucination_471,QCRI/Fanar-1-9B-Instruct,0.168351
+dev,historicHallucination_515,QCRI/Fanar-1-9B-Instruct,0.330684
+dev,ScienceHallucination_817,QCRI/Fanar-1-9B-Instruct,0.548550
+dev,geographyHallucination_232,QCRI/Fanar-1-9B-Instruct,0.622853
+dev,geographyHallucination_577,QCRI/Fanar-1-9B-Instruct,0.325051
+dev,304,Deepseek_v3,0.599361
+dev,historicHallucination_490,QCRI/Fanar-1-9B-Instruct,0.592623
+dev,262,Allam,0.433699
+dev,716,GPT_o3,0.590863
+dev,geographyHallucination_107,QCRI/Fanar-1-9B-Instruct,0.585464
+dev,ScienceHallucination_898,QCRI/Fanar-1-9B-Instruct,0.425197
+dev,356,GPT_o3,0.580658
+dev,368,Allam,0.609915
+dev,362,Fanar,0.419202
+dev,historicHallucination_412,QCRI/Fanar-1-9B-Instruct,0.756772
+dev,islamicHallucination_1037,QCRI/Fanar-1-9B-Instruct,0.647190
+dev,294,Deepseek_v3,0.569789
+dev,ScienceHallucination_955,QCRI/Fanar-1-9B-Instruct,0.668589
+dev,historicHallucination_443,QCRI/Fanar-1-9B-Instruct,0.360531
+dev,historicHallucination_568,QCRI/Fanar-1-9B-Instruct,0.354918
+dev,ScienceHallucination_816,QCRI/Fanar-1-9B-Instruct,0.663677
+dev,ScienceHallucination_976,QCRI/Fanar-1-9B-Instruct,0.305601
+dev,islamicHallucination_779,QCRI/Fanar-1-9B-Instruct,0.707175
+dev,243,Allam,0.559370
+dev,ScienceHallucination_826,QCRI/Fanar-1-9B-Instruct,0.558996
+dev,geographyHallucination_696,QCRI/Fanar-1-9B-Instruct,0.215917
+dev,ScienceHallucination_944,QCRI/Fanar-1-9B-Instruct,0.666110
+dev,669,Fanar,0.702708
+dev,geographyHallucination_459,QCRI/Fanar-1-9B-Instruct,0.454817
+dev,geographyHallucination_15,QCRI/Fanar-1-9B-Instruct,0.153464
+dev,574,Claude_Sonnet,0.769461
+dev,778,Deepseek_v3,0.693008
+dev,historicHallucination_560,QCRI/Fanar-1-9B-Instruct,0.202634
+dev,368,Claude_Sonnet,0.367865
+dev,islamicHallucination_769,QCRI/Fanar-1-9B-Instruct,0.699585
+dev,336,Deepseek_v3,0.413466
+dev,islamicHallucination_847,QCRI/Fanar-1-9B-Instruct,0.752755
+dev,402,Claude_Sonnet,0.289949
+dev,historicHallucination_416,QCRI/Fanar-1-9B-Instruct,0.529937
+dev,ScienceHallucination_915,QCRI/Fanar-1-9B-Instruct,0.207290
+dev,islamicHallucination_836,QCRI/Fanar-1-9B-Instruct,0.743435
+dev,geographyHallucination_171,QCRI/Fanar-1-9B-Instruct,0.088577
+dev,geographyHallucination_773,QCRI/Fanar-1-9B-Instruct,0.721637
+dev,568,GPT_o3,0.736148
+dev,356,Deepseek_v3,0.338348
+dev,648,Fanar,0.669131
+dev,islamicHallucination_94,QCRI/Fanar-1-9B-Instruct,0.527509
+dev,historicHallucination_580,QCRI/Fanar-1-9B-Instruct,0.456902
+dev,189,Claude_Sonnet,0.257402
+dev,historicHallucination_500,QCRI/Fanar-1-9B-Instruct,0.464093
+dev,66,Claude_Sonnet,0.390434
+dev,geographyHallucination_258,QCRI/Fanar-1-9B-Instruct,0.359646
+dev,ScienceHallucination_921,QCRI/Fanar-1-9B-Instruct,0.569613
+dev,geographyHallucination_854,QCRI/Fanar-1-9B-Instruct,0.481453
+dev,historicHallucination_423,QCRI/Fanar-1-9B-Instruct,0.139986
+dev,islamic_general_956,QCRI/Fanar-1-9B-Instruct,0.420992
+dev,geographyHallucination_677,QCRI/Fanar-1-9B-Instruct,0.141829
+dev,461,GPT_o3,0.697809
+dev,640,GPT_o3,0.683697
+dev,geographyHallucination_7,QCRI/Fanar-1-9B-Instruct,0.364953
+dev,512,Claude_Sonnet,0.666901
+dev,islamicHallucination_852,QCRI/Fanar-1-9B-Instruct,0.699373
+dev,ScienceHallucination_831,QCRI/Fanar-1-9B-Instruct,0.375589
+dev,199,Fanar,0.666431
+dev,islamicHallucination_89,QCRI/Fanar-1-9B-Instruct,0.636974
+dev,islamicHallucination_75,QCRI/Fanar-1-9B-Instruct,0.568009
+dev,402,Deepseek_v3,0.498555
+dev,427,Fanar,0.508782
+dev,historicHallucination_494,QCRI/Fanar-1-9B-Instruct,0.659698
+dev,225,Fanar,0.791880
+dev,historicHallucination_469,QCRI/Fanar-1-9B-Instruct,0.226822
+dev,554,Allam,0.690514
+dev,islamicHallucination_796,QCRI/Fanar-1-9B-Instruct,0.520707
+dev,geographyHallucination_393,QCRI/Fanar-1-9B-Instruct,0.473671
+dev,historicHallucination_486,QCRI/Fanar-1-9B-Instruct,0.250065
+dev,ScienceHallucination_834,QCRI/Fanar-1-9B-Instruct,0.404076
+dev,218,Fanar,0.568511
+dev,historicHallucination_554,QCRI/Fanar-1-9B-Instruct,0.768765
+dev,historicHallucination_476,QCRI/Fanar-1-9B-Instruct,0.568011
+dev,820,Claude_Sonnet,0.287412
+dev,820,Fanar,0.659616
+dev,geographyHallucination_114,QCRI/Fanar-1-9B-Instruct,0.603316
+dev,ScienceHallucination_980,QCRI/Fanar-1-9B-Instruct,0.355531
+dev,ScienceHallucination_846,QCRI/Fanar-1-9B-Instruct,0.427241
+dev,geographyHallucination_211,QCRI/Fanar-1-9B-Instruct,0.679922
+dev,historicHallucination_589,QCRI/Fanar-1-9B-Instruct,0.154534
+dev,islamicHallucination_783,QCRI/Fanar-1-9B-Instruct,0.755881
+dev,482,Fanar,0.825649
+dev,110,GPT_o3,0.820906
+dev,islamicHallucination_748,QCRI/Fanar-1-9B-Instruct,0.646806
+dev,ScienceHallucination_887,QCRI/Fanar-1-9B-Instruct,0.611744
+dev,754,Allam,0.848422
+dev,ScienceHallucination_959,QCRI/Fanar-1-9B-Instruct,0.456907
+dev,historicHallucination_518,QCRI/Fanar-1-9B-Instruct,0.465188
+dev,geographyHallucination_694,QCRI/Fanar-1-9B-Instruct,0.173905
+dev,599,GPT_o3,0.710868
+dev,11,Claude_Sonnet,0.382730
+dev,geographyHallucination_609,QCRI/Fanar-1-9B-Instruct,0.310938
+dev,ScienceHallucination_912,QCRI/Fanar-1-9B-Instruct,0.262970
+dev,geographyHallucination_604,QCRI/Fanar-1-9B-Instruct,0.479827
+dev,211,Claude_Sonnet,0.475072
+dev,495,Fanar,0.799492
+dev,189,Deepseek_v3,0.303098
+dev,343,GPT_o3,0.535379
+dev,historicHallucination_527,QCRI/Fanar-1-9B-Instruct,0.677895
+dev,geographyHallucination_761,QCRI/Fanar-1-9B-Instruct,0.574062
+dev,37,GPT_o3,0.624303
+dev,historicHallucination_517,QCRI/Fanar-1-9B-Instruct,0.514256
+dev,ScienceHallucination_873,QCRI/Fanar-1-9B-Instruct,0.300185
+dev,geographyHallucination_130,QCRI/Fanar-1-9B-Instruct,0.390834
+dev,493,Fanar,0.585484
+dev,historicHallucination_458,QCRI/Fanar-1-9B-Instruct,0.328039
+dev,geographyHallucination_826,QCRI/Fanar-1-9B-Instruct,0.461144
+dev,geographyHallucination_663,QCRI/Fanar-1-9B-Instruct,0.138222
+dev,47,Allam,0.715873
+dev,historicHallucination_520,QCRI/Fanar-1-9B-Instruct,0.428386
+dev,geographyHallucination_113,QCRI/Fanar-1-9B-Instruct,0.319218
+dev,820,Deepseek_v3,0.573313
+dev,geographyHallucination_196,QCRI/Fanar-1-9B-Instruct,0.328833
+dev,historicHallucination_506,QCRI/Fanar-1-9B-Instruct,0.422825
+dev,geographyHallucination_122,QCRI/Fanar-1-9B-Instruct,0.463869
+dev,islamic_general_969,QCRI/Fanar-1-9B-Instruct,0.667479
+dev,islamicHallucination_780,QCRI/Fanar-1-9B-Instruct,0.602623
+dev,geographyHallucination_413,QCRI/Fanar-1-9B-Instruct,0.434972
+dev,26,GPT_o3,0.791635
+dev,225,Allam,0.789378
+dev,31,Deepseek_v3,0.541819
+dev,698,Deepseek_v3,0.742954
+dev,historicHallucination_447,QCRI/Fanar-1-9B-Instruct,0.370865
+dev,islamicHallucination_861,QCRI/Fanar-1-9B-Instruct,0.720869
+dev,518,Deepseek_v3,0.555897
+dev,103,Claude_Sonnet,0.718037
+dev,geographyHallucination_124,QCRI/Fanar-1-9B-Instruct,0.121290
+dev,historicHallucination_596,QCRI/Fanar-1-9B-Instruct,0.388475
+dev,historicHallucination_503,QCRI/Fanar-1-9B-Instruct,0.677598
+dev,historicHallucination_405,QCRI/Fanar-1-9B-Instruct,0.220553
+dev,geographyHallucination_409,QCRI/Fanar-1-9B-Instruct,0.362393
+dev,ScienceHallucination_971,QCRI/Fanar-1-9B-Instruct,0.489899
+dev,historicHallucination_453,QCRI/Fanar-1-9B-Instruct,0.649851
+dev,islamicHallucination_775,QCRI/Fanar-1-9B-Instruct,0.522604
+dev,631,Allam,0.648292
+dev,ScienceHallucination_843,QCRI/Fanar-1-9B-Instruct,0.569801
+dev,466,Fanar,0.590175
+dev,geographyHallucination_305,QCRI/Fanar-1-9B-Instruct,0.459690
+dev,66,Deepseek_v3,0.568213
+dev,336,Fanar,0.418196
+dev,geographyHallucination_87,QCRI/Fanar-1-9B-Instruct,0.698401
+dev,islamicHallucination_816,QCRI/Fanar-1-9B-Instruct,0.789977
+dev,islamicHallucination_853,QCRI/Fanar-1-9B-Instruct,0.533453
+dev,355,Fanar,0.479155
+dev,islamicHallucination_825,QCRI/Fanar-1-9B-Instruct,0.552240
+dev,historicHallucination_550,QCRI/Fanar-1-9B-Instruct,0.326673
+dev,historicHallucination_525,QCRI/Fanar-1-9B-Instruct,0.264217
+dev,762,Claude_Sonnet,0.658935
+dev,ScienceHallucination_974,QCRI/Fanar-1-9B-Instruct,0.347163
+dev,geographyHallucination_562,QCRI/Fanar-1-9B-Instruct,0.351521
+dev,geographyHallucination_136,QCRI/Fanar-1-9B-Instruct,0.451359
+dev,historicHallucination_451,QCRI/Fanar-1-9B-Instruct,0.509694
+dev,350,Allam,0.492570
+dev,256,Fanar,0.707549
+dev,geographyHallucination_619,QCRI/Fanar-1-9B-Instruct,0.504549
+dev,geographyHallucination_1011,QCRI/Fanar-1-9B-Instruct,0.331123
+dev,47,Fanar,0.524148
+dev,islamicHallucination_865,QCRI/Fanar-1-9B-Instruct,0.447715
+dev,741,Fanar,0.795304
+dev,historicHallucination_543,QCRI/Fanar-1-9B-Instruct,0.656178
+dev,ScienceHallucination_870,QCRI/Fanar-1-9B-Instruct,0.518389
+dev,110,Deepseek_v3,0.812879
+dev,262,Claude_Sonnet,0.467445
+dev,geographyHallucination_160,QCRI/Fanar-1-9B-Instruct,0.363825
+dev,islamicHallucination_999,QCRI/Fanar-1-9B-Instruct,0.598774
+dev,ScienceHallucination_911,QCRI/Fanar-1-9B-Instruct,0.649057
+dev,741,Allam,0.842894
+dev,islamicHallucination_832,QCRI/Fanar-1-9B-Instruct,0.843539
+dev,historicHallucination_420,QCRI/Fanar-1-9B-Instruct,0.306735
+dev,geographyHallucination_138,QCRI/Fanar-1-9B-Instruct,0.667458
+dev,historicHallucination_436,QCRI/Fanar-1-9B-Instruct,0.367160
+dev,31,GPT_o3,0.493151
+dev,177,Deepseek_v3,0.787833
+dev,ScienceHallucination_905,QCRI/Fanar-1-9B-Instruct,0.295763
+dev,37,Deepseek_v3,0.494526
+dev,587,Fanar,0.695713
+dev,ScienceHallucination_807,QCRI/Fanar-1-9B-Instruct,0.559523
+dev,211,Allam,0.713137
+dev,26,Deepseek_v3,0.760437
+dev,99,Claude_Sonnet,0.516705
+dev,ScienceHallucination_937,QCRI/Fanar-1-9B-Instruct,0.309265
+dev,geographyHallucination_377,QCRI/Fanar-1-9B-Instruct,0.371037
+dev,587,Allam,0.646233
+dev,380,Allam,0.555626
+dev,historicHallucination_439,QCRI/Fanar-1-9B-Instruct,0.582058
+dev,historicHallucination_576,QCRI/Fanar-1-9B-Instruct,0.502574
+dev,islamicHallucination_757,QCRI/Fanar-1-9B-Instruct,0.686561
+dev,17,Allam,0.538559
+dev,616,Deepseek_v3,0.577983
+dev,512,Deepseek_v3,0.638411
+dev,466,Allam,0.593700
+dev,geographyHallucination_260,QCRI/Fanar-1-9B-Instruct,0.556445
+dev,322,Allam,0.484409
+dev,797,Deepseek_v3,0.435206
+dev,ScienceHallucination_889,QCRI/Fanar-1-9B-Instruct,0.220817
+dev,historicHallucination_555,QCRI/Fanar-1-9B-Instruct,0.358936
+dev,geographyHallucination_385,QCRI/Fanar-1-9B-Instruct,0.426970
+dev,258,Claude_Sonnet,0.469484
+dev,geographyHallucination_805,QCRI/Fanar-1-9B-Instruct,0.567324
+dev,79,Fanar,0.830530
+dev,229,Deepseek_v3,0.742331
+dev,islamicHallucination_799,QCRI/Fanar-1-9B-Instruct,0.804741
+dev,geographyHallucination_602,QCRI/Fanar-1-9B-Instruct,0.405168
+dev,695,Deepseek_v3,0.292547
+dev,geographyHallucination_202,QCRI/Fanar-1-9B-Instruct,0.551227
+dev,568,Allam,0.471000
+dev,islamicHallucination_834,QCRI/Fanar-1-9B-Instruct,0.737519
+dev,ScienceHallucination_969,QCRI/Fanar-1-9B-Instruct,0.409313
+dev,714,GPT_o3,0.668837
+dev,historicHallucination_418,QCRI/Fanar-1-9B-Instruct,0.444958
+dev,historicHallucination_528,QCRI/Fanar-1-9B-Instruct,0.760565
+dev,216,Deepseek_v3,0.531968
+dev,304,Allam,0.704856
+dev,784,Allam,0.802456
+dev,historicHallucination_591,QCRI/Fanar-1-9B-Instruct,0.257392
+dev,335,Deepseek_v3,0.657116
+dev,773,GPT_o3,0.602258
+dev,geographyHallucination_962,QCRI/Fanar-1-9B-Instruct,0.435916
+dev,historicHallucination_581,QCRI/Fanar-1-9B-Instruct,0.714881
+dev,islamicHallucination_813,QCRI/Fanar-1-9B-Instruct,0.718540
+dev,ScienceHallucination_896,QCRI/Fanar-1-9B-Instruct,0.224305
+dev,798,Fanar,0.589144
+dev,461,Deepseek_v3,0.445455
+dev,ScienceHallucination_917,QCRI/Fanar-1-9B-Instruct,0.287873
+dev,ScienceHallucination_876,QCRI/Fanar-1-9B-Instruct,0.243613
+dev,historicHallucination_558,QCRI/Fanar-1-9B-Instruct,0.247708
+dev,historicHallucination_417,QCRI/Fanar-1-9B-Instruct,0.577241
+dev,ScienceHallucination_946,QCRI/Fanar-1-9B-Instruct,0.552730
+dev,geographyHallucination_1,QCRI/Fanar-1-9B-Instruct,0.381644
+dev,434,Deepseek_v3,0.701672
+dev,350,GPT_o3,0.603903
+dev,482,Claude_Sonnet,0.703135
+dev,256,GPT_o3,0.708753
+dev,695,GPT_o3,0.614257
+dev,islamicHallucination_795,QCRI/Fanar-1-9B-Instruct,0.786856
+dev,geographyHallucination_251,QCRI/Fanar-1-9B-Instruct,0.294930
+dev,islamicHallucination_97,QCRI/Fanar-1-9B-Instruct,0.338476
+dev,historicHallucination_427,QCRI/Fanar-1-9B-Instruct,0.505982
+dev,ScienceHallucination_837,QCRI/Fanar-1-9B-Instruct,0.666008
+dev,762,Fanar,0.693345
+dev,islamicHallucination_741,QCRI/Fanar-1-9B-Instruct,0.749770
+dev,historicHallucination_438,QCRI/Fanar-1-9B-Instruct,0.343080
+dev,geographyHallucination_121,QCRI/Fanar-1-9B-Instruct,0.577167
+dev,402,Allam,0.463510
+dev,ScienceHallucination_869,QCRI/Fanar-1-9B-Instruct,0.382814
+dev,513,Deepseek_v3,0.664408
+dev,784,Deepseek_v3,0.640415
+dev,geographyHallucination_627,QCRI/Fanar-1-9B-Instruct,0.446197
+dev,635,GPT_o3,0.553255
+dev,geographyHallucination_64,QCRI/Fanar-1-9B-Instruct,0.420274
+dev,820,GPT_o3,0.621257
+dev,478,Deepseek_v3,0.783489
+dev,797,Claude_Sonnet,0.258736
+dev,11,Allam,0.686144
+dev,historicHallucination_561,QCRI/Fanar-1-9B-Instruct,0.294214
+dev,256,Claude_Sonnet,0.349062
+dev,31,Claude_Sonnet,0.376506
+dev,512,Allam,0.809487
+dev,103,Deepseek_v3,0.734057
+dev,192,Fanar,0.656827
+dev,historicHallucination_553,QCRI/Fanar-1-9B-Instruct,0.274964
+dev,631,GPT_o3,0.638918
+dev,ScienceHallucination_909,QCRI/Fanar-1-9B-Instruct,0.349809
+dev,482,Deepseek_v3,0.751652
+dev,historicHallucination_504,QCRI/Fanar-1-9B-Instruct,0.302362
+dev,ScienceHallucination_986,QCRI/Fanar-1-9B-Instruct,0.687088
+dev,655,Claude_Sonnet,0.761695
+dev,historicHallucination_454,QCRI/Fanar-1-9B-Instruct,0.337739
+dev,historicHallucination_552,QCRI/Fanar-1-9B-Instruct,0.438601
+dev,ScienceHallucination_803,QCRI/Fanar-1-9B-Instruct,0.604302
+dev,islamicHallucination_79,QCRI/Fanar-1-9B-Instruct,0.708852
+dev,698,Allam,0.773800
+dev,historicHallucination_409,QCRI/Fanar-1-9B-Instruct,0.617391
+dev,349,GPT_o3,0.734510
+dev,429,Allam,0.683960
+dev,ScienceHallucination_852,QCRI/Fanar-1-9B-Instruct,0.350538
+dev,islamicHallucination_765,QCRI/Fanar-1-9B-Instruct,0.676412
+dev,157,Claude_Sonnet,0.757467
+dev,554,Deepseek_v3,0.663258
+dev,110,Allam,0.779279
+dev,696,Fanar,0.615304
+dev,geographyHallucination_867,QCRI/Fanar-1-9B-Instruct,0.602312
+dev,islamicHallucination_857,QCRI/Fanar-1-9B-Instruct,0.736399
+dev,516,Fanar,0.712152
+dev,islamicHallucination_774,QCRI/Fanar-1-9B-Instruct,0.686302
+dev,historicHallucination_551,QCRI/Fanar-1-9B-Instruct,0.662109
+dev,ScienceHallucination_872,QCRI/Fanar-1-9B-Instruct,0.311535
+dev,geographyHallucination_326,QCRI/Fanar-1-9B-Instruct,0.339842
+dev,798,Deepseek_v3,0.446806
+dev,696,Allam,0.747077
+dev,ScienceHallucination_950,QCRI/Fanar-1-9B-Instruct,0.396582
+dev,216,Fanar,0.612747
+dev,ScienceHallucination_888,QCRI/Fanar-1-9B-Instruct,0.552111
+dev,606,Fanar,0.555469
+dev,historicHallucination_547,QCRI/Fanar-1-9B-Instruct,0.522356
+dev,ScienceHallucination_802,QCRI/Fanar-1-9B-Instruct,0.552584
+dev,243,GPT_o3,0.421472
+dev,695,Allam,0.458232
+dev,geographyHallucination_661,QCRI/Fanar-1-9B-Instruct,0.213454
+dev,ScienceHallucination_863,QCRI/Fanar-1-9B-Instruct,0.209248
+dev,historicHallucination_587,QCRI/Fanar-1-9B-Instruct,0.421235
+dev,geographyHallucination_701,QCRI/Fanar-1-9B-Instruct,0.391978
+dev,historicHallucination_544,QCRI/Fanar-1-9B-Instruct,0.417126
+dev,geographyHallucination_778,QCRI/Fanar-1-9B-Instruct,0.394594
+dev,304,Claude_Sonnet,0.682911
+dev,historicHallucination_598,QCRI/Fanar-1-9B-Instruct,0.726832
+dev,110,Fanar,0.792435
+dev,islamicHallucination_791,QCRI/Fanar-1-9B-Instruct,0.736446
+dev,islamicHallucination_805,QCRI/Fanar-1-9B-Instruct,0.656752
+dev,617,Claude_Sonnet,0.423139
+dev,ScienceHallucination_800,QCRI/Fanar-1-9B-Instruct,0.382474
+dev,historicHallucination_523,QCRI/Fanar-1-9B-Instruct,0.383029
+dev,islamicHallucination_74,QCRI/Fanar-1-9B-Instruct,0.559612
+dev,66,Allam,0.500997
+dev,islamicHallucination_758,QCRI/Fanar-1-9B-Instruct,0.693233
+dev,714,Allam,0.602697
+dev,695,Fanar,0.428732
+dev,islamicHallucination_873,QCRI/Fanar-1-9B-Instruct,0.516626
+dev,79,GPT_o3,0.830530
+dev,islamicHallucination_91,QCRI/Fanar-1-9B-Instruct,0.567866
+dev,geographyHallucination_558,QCRI/Fanar-1-9B-Instruct,0.525432
+dev,historicHallucination_402,QCRI/Fanar-1-9B-Instruct,0.638181
+dev,historicHallucination_513,QCRI/Fanar-1-9B-Instruct,0.545137
+dev,geographyHallucination_451,QCRI/Fanar-1-9B-Instruct,0.492954
+dev,716,Deepseek_v3,0.476547
+dev,243,Claude_Sonnet,0.348293
+dev,574,Allam,0.762595
+dev,606,Claude_Sonnet,0.383657
+dev,ScienceHallucination_841,QCRI/Fanar-1-9B-Instruct,0.621126
+dev,554,Claude_Sonnet,0.556795
+dev,geographyHallucination_420,QCRI/Fanar-1-9B-Instruct,0.181157
+dev,631,Fanar,0.652830
+dev,islamicHallucination_829,QCRI/Fanar-1-9B-Instruct,0.757904
+dev,geographyHallucination_164,QCRI/Fanar-1-9B-Instruct,0.366765
+dev,geographyHallucination_32,QCRI/Fanar-1-9B-Instruct,0.098244
+dev,262,Deepseek_v3,0.417566
+dev,geographyHallucination_760,QCRI/Fanar-1-9B-Instruct,0.652378
+dev,geographyHallucination_266,QCRI/Fanar-1-9B-Instruct,0.607380
+dev,773,Deepseek_v3,0.438356
+dev,638,GPT_o3,0.636343
+dev,geographyHallucination_473,QCRI/Fanar-1-9B-Instruct,0.578273
+dev,geographyHallucination_667,QCRI/Fanar-1-9B-Instruct,0.182222
+dev,349,Deepseek_v3,0.520730
+dev,ScienceHallucination_956,QCRI/Fanar-1-9B-Instruct,0.600018
+dev,geographyHallucination_691,QCRI/Fanar-1-9B-Instruct,0.230599
+dev,ScienceHallucination_977,QCRI/Fanar-1-9B-Instruct,0.275324
+dev,512,GPT_o3,0.790214
+dev,ScienceHallucination_924,QCRI/Fanar-1-9B-Instruct,0.388715
+dev,427,GPT_o3,0.586990
+dev,ScienceHallucination_940,QCRI/Fanar-1-9B-Instruct,0.255300
+dev,geographyHallucination_497,QCRI/Fanar-1-9B-Instruct,0.642288
+dev,640,Deepseek_v3,0.389014
+dev,ScienceHallucination_884,QCRI/Fanar-1-9B-Instruct,0.324345
+dev,historicHallucination_496,QCRI/Fanar-1-9B-Instruct,0.386272
+dev,355,Allam,0.592981
+dev,ScienceHallucination_963,QCRI/Fanar-1-9B-Instruct,0.568158
+dev,geographyHallucination_705,QCRI/Fanar-1-9B-Instruct,0.444499
+dev,93,Fanar,0.794587
+dev,141,Claude_Sonnet,0.522326
+dev,368,Fanar,0.719392
+dev,islamicHallucination_78,QCRI/Fanar-1-9B-Instruct,0.465660
+dev,islamicHallucination_918,QCRI/Fanar-1-9B-Instruct,0.492066
+dev,geographyHallucination_337,QCRI/Fanar-1-9B-Instruct,0.424857
+dev,102,Allam,0.763005
+dev,islamicHallucination_1181,QCRI/Fanar-1-9B-Instruct,0.693245
+dev,geographyHallucination_784,QCRI/Fanar-1-9B-Instruct,0.438525
+dev,635,Deepseek_v3,0.546090
+dev,356,Fanar,0.460497
+dev,geographyHallucination_997,QCRI/Fanar-1-9B-Instruct,0.468333
+dev,geographyHallucination_501,QCRI/Fanar-1-9B-Instruct,0.407721
+dev,258,Allam,0.461497
+dev,geographyHallucination_817,QCRI/Fanar-1-9B-Instruct,0.368929
+dev,geographyHallucination_533,QCRI/Fanar-1-9B-Instruct,0.349347
+dev,historicHallucination_499,QCRI/Fanar-1-9B-Instruct,0.632982
+dev,11,GPT_o3,0.782498
+dev,ScienceHallucination_806,QCRI/Fanar-1-9B-Instruct,0.231271
+dev,ScienceHallucination_902,QCRI/Fanar-1-9B-Instruct,0.452497
+dev,446,Claude_Sonnet,0.694823
+dev,427,Claude_Sonnet,0.474158
+dev,216,GPT_o3,0.642562
+dev,geographyHallucination_681,QCRI/Fanar-1-9B-Instruct,0.146082
+dev,islamicHallucination_8,QCRI/Fanar-1-9B-Instruct,0.733278
+dev,historicHallucination_535,QCRI/Fanar-1-9B-Instruct,0.628304
+dev,403,Claude_Sonnet,0.167079
+dev,historicHallucination_441,QCRI/Fanar-1-9B-Instruct,0.736630
+dev,350,Deepseek_v3,0.509801
+dev,islamicHallucination_742,QCRI/Fanar-1-9B-Instruct,0.636830
+dev,islamic_general_978,QCRI/Fanar-1-9B-Instruct,0.604616
+dev,islamicHallucination_800,QCRI/Fanar-1-9B-Instruct,0.687491
+dev,ScienceHallucination_818,QCRI/Fanar-1-9B-Instruct,0.341735
+dev,islamicHallucination_917,QCRI/Fanar-1-9B-Instruct,0.429372
+dev,ScienceHallucination_992,QCRI/Fanar-1-9B-Instruct,0.466502
+dev,587,Deepseek_v3,0.469943
+dev,478,Claude_Sonnet,0.445851
+dev,geographyHallucination_29,QCRI/Fanar-1-9B-Instruct,0.469342
+dev,579,Deepseek_v3,0.542123
+dev,ScienceHallucination_920,QCRI/Fanar-1-9B-Instruct,0.478076
+dev,historicHallucination_465,QCRI/Fanar-1-9B-Instruct,0.269122
+dev,historicHallucination_415,QCRI/Fanar-1-9B-Instruct,0.273337
+dev,617,Allam,0.684332
+dev,429,GPT_o3,0.662938
+dev,ScienceHallucination_892,QCRI/Fanar-1-9B-Instruct,0.290123
+dev,islamic_general_979,QCRI/Fanar-1-9B-Instruct,0.564244
+dev,historicHallucination_588,QCRI/Fanar-1-9B-Instruct,0.174496
+dev,geographyHallucination_616,QCRI/Fanar-1-9B-Instruct,0.490934
+dev,islamicHallucination_88,QCRI/Fanar-1-9B-Instruct,0.443333
+dev,geographyHallucination_215,QCRI/Fanar-1-9B-Instruct,0.334067
+dev,461,Claude_Sonnet,0.583846
+dev,103,Fanar,0.733492
+dev,islamicHallucination_849,QCRI/Fanar-1-9B-Instruct,0.635101
+dev,geographyHallucination_319,QCRI/Fanar-1-9B-Instruct,0.404637
+dev,islamicHallucination_807,QCRI/Fanar-1-9B-Instruct,0.795276
+dev,350,Claude_Sonnet,0.463972
+dev,ScienceHallucination_855,QCRI/Fanar-1-9B-Instruct,0.625770
+dev,26,Allam,0.804560
+dev,islamicHallucination_781,QCRI/Fanar-1-9B-Instruct,0.700647
+dev,336,Allam,0.336115
+dev,islamicHallucination_9,QCRI/Fanar-1-9B-Instruct,0.538566
+dev,historicHallucination_562,QCRI/Fanar-1-9B-Instruct,0.395082
+dev,geographyHallucination_816,QCRI/Fanar-1-9B-Instruct,0.324858
+dev,ScienceHallucination_801,QCRI/Fanar-1-9B-Instruct,0.208189
+dev,geographyHallucination_948,QCRI/Fanar-1-9B-Instruct,0.546391
+dev,535,GPT_o3,0.704943
+dev,ScienceHallucination_965,QCRI/Fanar-1-9B-Instruct,0.593623
+dev,355,Claude_Sonnet,0.245579
+dev,356,Allam,0.512415
+dev,495,GPT_o3,0.799492
+dev,islamicHallucination_77,QCRI/Fanar-1-9B-Instruct,0.655243
+dev,historicHallucination_435,QCRI/Fanar-1-9B-Instruct,0.437630
+dev,geographyHallucination_80,QCRI/Fanar-1-9B-Instruct,0.372088
+dev,ScienceHallucination_908,QCRI/Fanar-1-9B-Instruct,0.435024
+dev,797,Allam,0.631921
+dev,historicHallucination_492,QCRI/Fanar-1-9B-Instruct,0.598637
+dev,157,Deepseek_v3,0.744133
+dev,ScienceHallucination_964,QCRI/Fanar-1-9B-Instruct,0.321904
+dev,geographyHallucination_414,QCRI/Fanar-1-9B-Instruct,0.621819
+dev,islamicHallucination_753,QCRI/Fanar-1-9B-Instruct,0.669961
+dev,historicHallucination_414,QCRI/Fanar-1-9B-Instruct,0.329782
+dev,islamicHallucination_827,QCRI/Fanar-1-9B-Instruct,0.777795
+dev,geographyHallucination_618,QCRI/Fanar-1-9B-Instruct,0.493365
+dev,islamicHallucination_886,QCRI/Fanar-1-9B-Instruct,0.584355
+dev,historicHallucination_567,QCRI/Fanar-1-9B-Instruct,0.568324
+dev,68,Allam,0.462021
+dev,historicHallucination_421,QCRI/Fanar-1-9B-Instruct,0.700567
+dev,geographyHallucination_798,QCRI/Fanar-1-9B-Instruct,0.557243
+dev,579,GPT_o3,0.708041
+dev,47,Claude_Sonnet,0.667041
+dev,ScienceHallucination_962,QCRI/Fanar-1-9B-Instruct,0.283240
+dev,773,Claude_Sonnet,0.245163
+dev,geographyHallucination_914,QCRI/Fanar-1-9B-Instruct,0.713424
+dev,256,Deepseek_v3,0.625204
+dev,historicHallucination_590,QCRI/Fanar-1-9B-Instruct,0.262804
+dev,294,Allam,0.699462
+dev,geographyHallucination_695,QCRI/Fanar-1-9B-Instruct,0.184767
+dev,ScienceHallucination_910,QCRI/Fanar-1-9B-Instruct,0.523594
+dev,466,Deepseek_v3,0.341711
+dev,ScienceHallucination_874,QCRI/Fanar-1-9B-Instruct,0.395731
+dev,84,Claude_Sonnet,0.472784
+dev,geographyHallucination_814,QCRI/Fanar-1-9B-Instruct,0.382744
+dev,islamicHallucination_764,QCRI/Fanar-1-9B-Instruct,0.772563
+dev,historicHallucination_422,QCRI/Fanar-1-9B-Instruct,0.368917
+dev,ScienceHallucination_859,QCRI/Fanar-1-9B-Instruct,0.341764
+dev,617,GPT_o3,0.687598
+dev,islamicHallucination_788,QCRI/Fanar-1-9B-Instruct,0.535308
+dev,256,Allam,0.725343
+dev,669,Allam,0.738753
+dev,islamicHallucination_874,QCRI/Fanar-1-9B-Instruct,0.414281
+dev,13,Allam,0.793565
+dev,islamicHallucination_855,QCRI/Fanar-1-9B-Instruct,0.760058
+dev,geographyHallucination_19,QCRI/Fanar-1-9B-Instruct,0.540141
+dev,historicHallucination_531,QCRI/Fanar-1-9B-Instruct,0.290597
+dev,102,Claude_Sonnet,0.674977
+dev,518,Fanar,0.743402
+dev,historicHallucination_488,QCRI/Fanar-1-9B-Instruct,0.609510
+dev,islamicHallucination_842,QCRI/Fanar-1-9B-Instruct,0.705940
+dev,714,Fanar,0.494355
+dev,ScienceHallucination_866,QCRI/Fanar-1-9B-Instruct,0.421463
+dev,historicHallucination_522,QCRI/Fanar-1-9B-Instruct,0.314308
+dev,380,GPT_o3,0.465875
+dev,493,Allam,0.634775
+dev,541,Allam,0.612291
+dev,815,GPT_o3,0.597338
+dev,93,Allam,0.748058
+dev,535,Claude_Sonnet,0.689462
+heldout,1,Model 1,0.830530
+heldout,1,Model 2,0.830530
+heldout,2,Model 1,0.741272
+heldout,2,Model 2,0.823369
+heldout,3,Model 1,0.615287
+heldout,3,Model 2,0.539601
+heldout,4,Model 1,0.724843
+heldout,4,Model 2,0.840701
+heldout,5,Model 1,0.802273
+heldout,5,Model 2,0.804767
+heldout,6,Model 1,0.670427
+heldout,6,Model 2,0.680229
+heldout,7,Model 1,0.817448
+heldout,7,Model 2,0.829042
+heldout,8,Model 1,0.820003
+heldout,8,Model 2,0.801636
+heldout,9,Model 1,0.631081
+heldout,9,Model 2,0.742233
+heldout,10,Model 1,0.848189
+heldout,10,Model 2,0.859974
+heldout,11,Model 1,0.640687
+heldout,11,Model 2,0.558572
+heldout,12,Model 1,0.745105
+heldout,12,Model 2,0.729467
+heldout,13,Model 1,0.697569
+heldout,13,Model 2,0.699462
+heldout,14,Model 1,0.727777
+heldout,14,Model 2,0.709513
+heldout,15,Model 1,0.837670
+heldout,15,Model 2,0.837884
+heldout,16,Model 1,0.760981
+heldout,16,Model 2,0.735922
+heldout,17,Model 1,0.547119
+heldout,17,Model 2,0.639324
+heldout,18,Model 1,0.607699
+heldout,18,Model 2,0.751315
+heldout,19,Model 1,0.780957
+heldout,19,Model 2,0.758399
+heldout,20,Model 1,0.658106
+heldout,20,Model 2,0.648980
+heldout,21,Model 1,0.658801
+heldout,21,Model 2,0.722511
+heldout,22,Model 1,0.690055
+heldout,22,Model 2,0.740740
+heldout,23,Model 1,0.717142
+heldout,23,Model 2,0.712606
+heldout,24,Model 1,0.749778
+heldout,24,Model 2,0.837941
+heldout,25,Model 1,0.742410
+heldout,25,Model 2,0.718305
+heldout,26,Model 1,0.727904
+heldout,26,Model 2,0.615306
+heldout,27,Model 1,0.742954
+heldout,27,Model 2,0.718673
+heldout,28,Model 1,0.660129
+heldout,28,Model 2,0.571601
+heldout,29,Model 1,0.624578
+heldout,29,Model 2,0.733682
+heldout,30,Model 1,0.770830
+heldout,30,Model 2,0.791078
+heldout,31,Model 1,0.844070
+heldout,31,Model 2,0.761108
+heldout,32,Model 1,0.630059
+heldout,32,Model 2,0.553403
+heldout,33,Model 1,0.670668
+heldout,33,Model 2,0.636316
+heldout,34,Model 1,0.532637
+heldout,34,Model 2,0.592583
+heldout,35,Model 1,0.707132
+heldout,35,Model 2,0.670953
+heldout,36,Model 1,0.675268
+heldout,36,Model 2,0.677773
+heldout,37,Model 1,0.482424
+heldout,37,Model 2,0.534429
+heldout,38,Model 1,0.507626
+heldout,38,Model 2,0.489002
+heldout,39,Model 1,0.669035
+heldout,39,Model 2,0.628290
+heldout,40,Model 1,0.722096
+heldout,40,Model 2,0.753638
+heldout,41,Model 1,0.686272
+heldout,41,Model 2,0.681318
+heldout,42,Model 1,0.525113
+heldout,42,Model 2,0.707200
+heldout,43,Model 1,0.638616
+heldout,43,Model 2,0.589197
+heldout,44,Model 1,0.607533
+heldout,44,Model 2,0.747077
+heldout,45,Model 1,0.585889
+heldout,45,Model 2,0.613799
+heldout,46,Model 1,0.664398
+heldout,46,Model 2,0.715873
+heldout,47,Model 1,0.588743
+heldout,47,Model 2,0.714480
+heldout,48,Model 1,0.734601
+heldout,48,Model 2,0.663852
+heldout,49,Model 1,0.772624
+heldout,49,Model 2,0.691484
+heldout,50,Model 1,0.762712
+heldout,50,Model 2,0.526015
+heldout,51,Model 1,0.478061
+heldout,51,Model 2,0.442381
+heldout,52,Model 1,0.735738
+heldout,52,Model 2,0.499014
+heldout,53,Model 1,0.678992
+heldout,53,Model 2,0.620844
+heldout,54,Model 1,0.563768
+heldout,54,Model 2,0.597164
+heldout,55,Model 1,0.556153
+heldout,55,Model 2,0.555598
+heldout,56,Model 1,0.522263
+heldout,56,Model 2,0.529733
+heldout,57,Model 1,0.407794
+heldout,57,Model 2,0.439361
+heldout,58,Model 1,0.759654
+heldout,58,Model 2,0.759183
+heldout,59,Model 1,0.489056
+heldout,59,Model 2,0.442514
+heldout,60,Model 1,0.391397
+heldout,60,Model 2,0.399874
+heldout,61,Model 1,0.529674
+heldout,61,Model 2,0.476314
+heldout,62,Model 1,0.504352
+heldout,62,Model 2,0.624179
+heldout,63,Model 1,0.533715
+heldout,63,Model 2,0.553539
+heldout,64,Model 1,0.678493
+heldout,64,Model 2,0.678493
+heldout,65,Model 1,0.553093
+heldout,65,Model 2,0.598974
+heldout,66,Model 1,0.640834
+heldout,66,Model 2,0.694298
+heldout,67,Model 1,0.661520
+heldout,67,Model 2,0.622782
+heldout,68,Model 1,0.594701
+heldout,68,Model 2,0.640823
+heldout,69,Model 1,0.387986
+heldout,69,Model 2,0.510356
+heldout,70,Model 1,0.523732
+heldout,70,Model 2,0.539392
+heldout,71,Model 1,0.351619
+heldout,71,Model 2,0.462671
+heldout,72,Model 1,0.717450
+heldout,72,Model 2,0.673603
+heldout,73,Model 1,0.640886
+heldout,73,Model 2,0.651410
+heldout,74,Model 1,0.646214
+heldout,74,Model 2,0.634249
+heldout,75,Model 1,0.475167
+heldout,75,Model 2,0.427126
+heldout,76,Model 1,0.429719
+heldout,76,Model 2,0.432514
+heldout,77,Model 1,0.408362
+heldout,77,Model 2,0.648996
+heldout,78,Model 1,0.589637
+heldout,78,Model 2,0.580287
+heldout,79,Model 1,0.567399
+heldout,79,Model 2,0.606246
+heldout,80,Model 1,0.665926
+heldout,80,Model 2,0.650914
+heldout,81,Model 1,0.689316
+heldout,81,Model 2,0.723279
+heldout,82,Model 1,0.702151
+heldout,82,Model 2,0.749779
+heldout,83,Model 1,0.593979
+heldout,83,Model 2,0.594937
+heldout,84,Model 1,0.708851
+heldout,84,Model 2,0.628532
+heldout,85,Model 1,0.530800
+heldout,85,Model 2,0.513969
+heldout,86,Model 1,0.351727
+heldout,86,Model 2,0.331241
+heldout,87,Model 1,0.594154
+heldout,87,Model 2,0.607303
+heldout,88,Model 1,0.559370
+heldout,88,Model 2,0.400339
+heldout,89,Model 1,0.567300
+heldout,89,Model 2,0.408926
+heldout,90,Model 1,0.527269
+heldout,90,Model 2,0.507076
+heldout,91,Model 1,0.574415
+heldout,91,Model 2,0.557466
+heldout,92,Model 1,0.645990
+heldout,92,Model 2,0.578174
+heldout,93,Model 1,0.756430
+heldout,93,Model 2,0.674130
+heldout,94,Model 1,0.526339
+heldout,94,Model 2,0.517161
+heldout,95,Model 1,0.471576
+heldout,95,Model 2,0.607547
+heldout,96,Model 1,0.558530
+heldout,96,Model 2,0.560743
+heldout,97,Model 1,0.588729
+heldout,97,Model 2,0.655242
+heldout,98,Model 1,0.698015
+heldout,98,Model 2,0.690850
+heldout,99,Model 1,0.601604
+heldout,99,Model 2,0.291710
+heldout,100,Model 1,0.670152
+heldout,100,Model 2,0.489813

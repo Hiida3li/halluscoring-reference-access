@@ -63,7 +63,30 @@ Eq. 3 is right, but the code behind the published E06 row did not follow it (cha
 ## Results
 
 <!-- results:start (written by `python -m halluscoring report`; do not edit by hand) -->
-The results appear here after the GPU runs.
+ROC-AUC, mean ± standard deviation over the seeds of each run. "Paper" is the published Table 2 (one run, seed 42).
+
+| Run | Paper ID | Full dev: paper | Full dev: new | Clean dev: paper | Clean dev: new | Held-out: paper | Held-out: new |
+|---|---|---|---|---|---|---|---|
+| **Reference-free: question + generated answer** | | | | | | | |
+| TF-IDF logistic regression (CPU baseline) | - | - | 0.8410 (1 run) | - | 0.7899 (1 run) | - | 0.6622 (1 run) |
+| CAMeLBERT QA | E03 | 0.9015 | not run yet | 0.8618 | not run yet | 0.7513 | not run yet |
+| ARBERT QA | E02 | 0.9084 | not run yet | 0.8732 | not run yet | 0.7889 | not run yet |
+| MARBERTv2 QA | E01 | 0.9016 | not run yet | 0.8751 | not run yet | 0.7589 | not run yet |
+| MARBERTv2 KD | E06 | 0.9004 | not run yet | 0.8799 | not run yet | 0.7637 | not run yet |
+| **Reference-aware: gold answer + generated answer** | | | | | | | |
+| Character n-gram similarity (CPU baseline) | - | - | 0.7916 (1 run) | - | 0.7412 (1 run) | - | 0.8058 (1 run) |
+| ARBERT NLI | E04 | 0.9651 | not run yet | 0.9355 | not run yet | 0.9489 | not run yet |
+| MARBERTv2 NLI | E05 | 0.9595 | not run yet | 0.9342 | not run yet | 0.9470 | not run yet |
+| CAMeLBERT NLI (new, not in the paper) | new | - | not run yet | - | not run yet | - | not run yet |
+
+For reference only: the paper reports 0.9272 clean-dev ROC-AUC for CAMeLBERT NLI (run S02). That number comes from the official-system ablation by another team member, with different settings, so it is not part of E01-E06 and is not compared with the new run above.
+
+**Other metrics** (mean ± sd; F1-macro at the fixed 0.5 threshold of the template):
+
+| Run | F1 full dev | F1 clean dev | F1 held-out | AUC-PR full dev | AUC-PR clean dev | AUC-PR held-out |
+|---|---|---|---|---|---|---|
+| TF-IDF logistic regression (CPU baseline) | 0.7586 (1 run) | 0.7118 (1 run) | 0.4999 (1 run) | 0.8791 (1 run) | 0.7688 (1 run) | 0.7807 (1 run) |
+| Character n-gram similarity (CPU baseline) | 0.5545 (1 run) | 0.5328 (1 run) | 0.5810 (1 run) | 0.8462 (1 run) | 0.7467 (1 run) | 0.8373 (1 run) |
 <!-- results:end -->
 
 Every number above is computed from files in [`results/`](results/): the scores of each run on

@@ -10,8 +10,8 @@
 *.ckpt
 .env
 merged_reviews*.csv
-data/
-runs/
+/data/
+/runs/
 
 # Python and editor files
 __pycache__/
