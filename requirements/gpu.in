@@ -1,0 +1,6 @@
+# The packages the GPU container needs. requirements/gpu.txt pins them and all their dependencies.
+torch==2.15.0
+transformers==5.27.0
+huggingface-hub==2.6.0
+numpy==2.5.5
+scikit-learn==1.10.0

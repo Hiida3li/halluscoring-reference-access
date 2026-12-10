@@ -1,0 +1,67 @@
+# All settings for this repository. Commands read this file and stop with an
+# error if a setting is missing or has the wrong type.
+
+[paths]
+# Outside the repository. "~" is your home folder.
+data_root = "~/research_data/halluscoring"
+runs_root = "~/research_runs/halluscoring"
+
+[kit]
+# The public starter kit, pinned to one commit. `fetch-data` downloads these
+# files from GitHub and checks their SHA-256. The data is never put in this repo.
+repo = "HalluScoring/HalluScoring2026-Track1-StarterKit"
+commit = "4d1d1edca7ece6e3c6a6e56130883d312d9d3c07"
+train = "task1.1_data/task1.1_train.xlsx"
+dev = "task1.1_data/task1.1_dev.xlsx"
+heldout = "task1.2_data/task1.2_dev.xlsx"
+task12_train = "task1.2_data/task1.2_train.xlsx"
+
+[kit.sha256]
+"task1.1_data/task1.1_train.xlsx" = "af797464c377a1ab6e3101d94d077a4415ba02132812a87f420e53fbab5aabd8"
+"task1.1_data/task1.1_dev.xlsx" = "df6887976b6d32e75a6ef033a67e7d0766c856a572351efd7ee4fcb340a5db6d"
+"task1.2_data/task1.2_dev.xlsx" = "05bb0ca4914e167484e5909e84afaa4c4fd9834d4022dada256037ac98897995"
+"task1.2_data/task1.2_train.xlsx" = "af797464c377a1ab6e3101d94d077a4415ba02132812a87f420e53fbab5aabd8"
+
+[team_labels]
+# The team's reviewed labels. Not public: the file stays in data_root.
+file = "team/merged_reviews.csv"
+sha256 = "514fd672b846bfe34a6714f363c2ab91b223dff4bd05f9cdba12aaf5020e72a5"
+
+[encoders]
+camelbert = "CAMeL-Lab/bert-base-arabic-camelbert-mix"
+arbert = "UBC-NLP/ARBERT"
+marbertv2 = "UBC-NLP/MARBERTv2"
+
+[training]
+# The paper's settings, except that the epoch is chosen on a validation set
+# and inputs are cut at 512 tokens, like the submission template.
+max_length = 512
+batch_size = 16
+eval_batch_size = 64
+epochs = 4
+learning_rate = 2e-5
+weight_decay = 0.01
+warmup_ratio = 0.1
+max_grad_norm = 1.0
+seeds = [42, 43, 44]
+validation_fraction = 0.1
+validation_seed = 2026
+
+[distillation]
+# Paper Eq. 3: (1 - alpha) * CE + alpha * T^2 * KL(teacher_T || student_T).
+# The teacher is MARBERTv2 on gold + answer; its labels are out-of-fold.
+alpha = 0.3
+temperature = 2.0
+folds = 5
+
+[scoring]
+threshold = 0.5
+bootstrap_resamples = 10000
+bootstrap_seed = 20261108
+
+[modal]
+# The Modal profile of your workspace. App and volume names are in remote.py.
+profile = "houiidaali"
+# Used only for the cost estimate: L4 at $0.80 per hour plus a little CPU and
+# memory (modal.com/pricing, December 2026). Modal's Usage page has the real cost.
+price_per_hour = 0.90

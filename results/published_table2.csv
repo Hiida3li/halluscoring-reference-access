@@ -1,0 +1,9 @@
+key,system,full_dev,clean_dev,heldout,hidden_test,source
+camelbert-scored,CAMeLBERT scored submission (not my part),0.9263,0.8713,,0.7596,"Table 2; hidden test: abstract and Section 5.1"
+camelbert-qa,CAMeLBERT QA (E03),0.9015,0.8618,0.7513,,Table 2
+arbert-qa,ARBERT QA (E02),0.9084,0.8732,0.7889,,Table 2
+marbertv2-qa,MARBERTv2 QA (E01),0.9016,0.8751,0.7589,,Table 2
+marbertv2-kd,MARBERTv2 KD (E06),0.9004,0.8799,0.7637,,Table 2
+arbert-nli,ARBERT NLI (E04),0.9651,0.9355,0.9489,,Table 2
+marbertv2-nli,MARBERTv2 NLI (E05),0.9595,0.9342,0.9470,,Table 2
+camelbert-nli-s02,"CAMeLBERT NLI (S02, official-system ablation by another team member, different settings)",,0.9272,,,"Appendix B.2; not in Table 2"

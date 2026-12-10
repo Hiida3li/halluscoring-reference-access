@@ -1,0 +1,23 @@
+# Data, labels, model weights, archives and secrets never go into this repository.
+*.xlsx
+*.xls
+*.zip
+*.tar
+*.gz
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+.env
+merged_reviews*.csv
+data/
+runs/
+
+# Python and editor files
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+.DS_Store
+.idea/

@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "HalluScoring 2026: reference access and generalization experiments (E01-E06)"
+authors:
+  - family-names: Ali
+    given-names: Hewida
+license: MIT
+repository-code: "https://github.com/Hiida3li/halluscoring-reference-access"
+preferred-citation:
+  type: conference-paper
+  title: "NAMAA Community at HalluScoring 2026: Beyond Predictive Performance: Reliability and Generalization in Arabic Hallucination Detection"
+  authors:
+    - family-names: Albahly
+      given-names: Najd
+    - family-names: Barmandah
+      given-names: Hassan
+    - family-names: Elsayed
+      given-names: Karim
+    - family-names: Ali
+      given-names: Hewida
+    - family-names: Abdullah
+      given-names: Yousef Ammar
+    - family-names: Nacar
+      given-names: Omer
+  collection-title: "Proceedings of The Fourth Arabic Natural Language Processing Conference: Shared Tasks"
+  publisher:
+    name: Association for Computational Linguistics
+  conference:
+    name: "ArabicNLP 2026"
+    city: Budapest
+    country: HU
+  year: 2026
+  month: 10
+  start: 1138
+  end: 1145
+  url: "https://aclanthology.org/2026.arabicnlp-sharedtasks.141/"
+  doi: "10.18653/2026.arabicnlp-sharedtasks.141"
