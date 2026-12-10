@@ -8,6 +8,7 @@ Modal, in the volume.
 
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import modal
@@ -39,4 +40,6 @@ def fine_tune(job: dict) -> dict:
 
     result = run_job(job)
     volume.commit()
-    return result
+    # Send back plain JSON values only: the Mac has no torch, so it cannot read torch objects
+    # such as torch.__version__.
+    return json.loads(json.dumps(result))
