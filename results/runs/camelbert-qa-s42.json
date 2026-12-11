@@ -1,0 +1,81 @@
+{
+  "run": "camelbert-qa-s42",
+  "kind": "model",
+  "encoder": "camelbert",
+  "input": "qa",
+  "seed": 42,
+  "fold": 0,
+  "model": "CAMeL-Lab/bert-base-arabic-camelbert-mix",
+  "model_revision": "9be352797bdf28a9ae21e2ae582aaaca7abdb22d",
+  "git_commit": "89ebc5a6fb02960e444f2d2c6be1fe6fac224cab",
+  "settings": {
+    "max_length": 512,
+    "batch_size": 16,
+    "eval_batch_size": 64,
+    "epochs": 4,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "max_grad_norm": 1.0,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "validation_fraction": 0.1,
+    "validation_seed": 2026
+  },
+  "distillation": null,
+  "data": {
+    "kit_repo": "HalluScoring/HalluScoring2026-Track1-StarterKit",
+    "kit_commit": "4d1d1edca7ece6e3c6a6e56130883d312d9d3c07",
+    "kit_sha256": {
+      "task1.1_data/task1.1_train.xlsx": "af797464c377a1ab6e3101d94d077a4415ba02132812a87f420e53fbab5aabd8",
+      "task1.1_data/task1.1_dev.xlsx": "df6887976b6d32e75a6ef033a67e7d0766c856a572351efd7ee4fcb340a5db6d",
+      "task1.2_data/task1.2_dev.xlsx": "05bb0ca4914e167484e5909e84afaa4c4fd9834d4022dada256037ac98897995",
+      "task1.2_data/task1.2_train.xlsx": "af797464c377a1ab6e3101d94d077a4415ba02132812a87f420e53fbab5aabd8"
+    },
+    "team_labels_sha256": "514fd672b846bfe34a6714f363c2ab91b223dff4bd05f9cdba12aaf5020e72a5",
+    "train_rows": 4249,
+    "validation_rows": 464,
+    "train_fingerprint": "c688940b4935c954620a3ee17044fdab6db5c64ff9059519aa3a1e59025c59fa",
+    "validation_fingerprint": "03b5a8afc55243a35f7c75de119558119239fad818b29134cb14ad0b221f850e"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6452996412614235,
+      "val_auc": 0.7314684922282702,
+      "seconds": 30.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4812442881048174,
+      "val_auc": 0.7899668929914146,
+      "seconds": 31.9
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3189190660036148,
+      "val_auc": 0.7894151095149917,
+      "seconds": 29.1
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.18797399102241025,
+      "val_auc": 0.7963731926753082,
+      "seconds": 29.0
+    }
+  ],
+  "best_epoch": 4,
+  "best_epoch_rule": "highest validation AUC; the earlier epoch wins a tie",
+  "seconds": 130.9,
+  "estimated_cost_usd": 0.033,
+  "gpu": "NVIDIA L4",
+  "versions": {
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "transformers": "5.27.0"
+  },
+  "finished_utc": "2026-12-10T18:26:27Z"
+}
