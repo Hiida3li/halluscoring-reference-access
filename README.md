@@ -176,8 +176,8 @@ python -m halluscoring fetch-data
 
 downloads the four starter-kit files from the
 [public kit](https://github.com/HalluScoring/HalluScoring2026-Track1-StarterKit) at a pinned
-commit and checks their SHA-256. The team's reviewed labels (`merged_reviews.csv`) are not public
-yet: training needs them in `~/research_data/halluscoring/team/`. Scoring and `report --check`
+commit and checks their SHA-256. The team's reviewed labels (`merged_reviews.csv`) are not public:
+training needs them in `~/research_data/halluscoring/team/`. Scoring and `report --check`
 need only the public files.
 
 ### Steps
@@ -244,9 +244,9 @@ results/                   scores, run records and tables (no question or answer
 ## Decisions and reasons
 
 - **Labels:** the 4,713-row training set of the published runs (the team's corrections), so that
-  the new runs train on the same data as the paper. The corrections are not public until the team
-  agrees; until then, readers can check every number from the committed scores, but cannot train
-  on exactly the same labels.
+  the new runs train on the same data as the paper. The corrections are not public, so
+  readers can check every number from the committed scores, but cannot train on exactly the same
+  labels.
 - **Validation:** 10% of the training question groups (seed 2026). Rows that share an ID or a
   question text are one group, so no question is split. Every model trains on the other rows, so
   it sees about 10% less data than in the paper, and some full-dev rows that copied training rows
