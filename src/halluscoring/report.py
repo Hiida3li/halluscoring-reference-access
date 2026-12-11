@@ -99,8 +99,9 @@ def collect(settings: Settings, log=print) -> None:
 
 
 def _csv(df: pd.DataFrame) -> str:
+    """10 decimals, so the README's 4 decimals are rounded once, from the full value."""
     buffer = StringIO()
-    df.to_csv(buffer, index=False, float_format="%.6f", lineterminator="\n")
+    df.to_csv(buffer, index=False, float_format="%.10f", lineterminator="\n")
     return buffer.getvalue()
 
 

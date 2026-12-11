@@ -72,7 +72,7 @@ ROC-AUC, mean ± standard deviation over the seeds of each run. "Paper" is the p
 | CAMeLBERT QA | E03 | 0.9015 | 0.9130 ± 0.0044 | 0.8618 | 0.8672 ± 0.0063 | 0.7513 | 0.7514 ± 0.0010 |
 | ARBERT QA | E02 | 0.9084 | 0.9078 ± 0.0050 | 0.8732 | 0.8611 ± 0.0045 | 0.7889 | 0.7858 ± 0.0069 |
 | MARBERTv2 QA | E01 | 0.9016 | 0.8969 ± 0.0087 | 0.8751 | 0.8616 ± 0.0025 | 0.7589 | 0.7503 ± 0.0120 |
-| MARBERTv2 KD | E06 | 0.9004 | 0.8849 ± 0.0058 | 0.8799 | 0.8558 ± 0.0060 | 0.7637 | 0.7369 ± 0.0154 |
+| MARBERTv2 KD | E06 | 0.9004 | 0.8849 ± 0.0058 | 0.8799 | 0.8558 ± 0.0059 | 0.7637 | 0.7369 ± 0.0154 |
 | **Reference-aware: gold answer + generated answer** | | | | | | | |
 | Character n-gram similarity (CPU baseline) | - | - | 0.7916 (1 run) | - | 0.7412 (1 run) | - | 0.8058 (1 run) |
 | ARBERT NLI | E04 | 0.9651 | 0.9593 ± 0.0025 | 0.9355 | 0.9316 ± 0.0017 | 0.9489 | 0.9578 ± 0.0047 |
@@ -93,7 +93,7 @@ For reference only: the paper reports 0.9272 clean-dev ROC-AUC for CAMeLBERT NLI
 | Character n-gram similarity (CPU baseline) | 0.5545 (1 run) | 0.5328 (1 run) | 0.5810 (1 run) | 0.8462 (1 run) | 0.7467 (1 run) | 0.8373 (1 run) |
 | ARBERT NLI | 0.9135 ± 0.0067 | 0.8746 ± 0.0056 | 0.9045 ± 0.0078 | 0.9744 ± 0.0034 | 0.9431 ± 0.0022 | 0.9715 ± 0.0074 |
 | MARBERTv2 NLI | 0.8895 ± 0.0058 | 0.8482 ± 0.0061 | 0.8943 ± 0.0201 | 0.9658 ± 0.0054 | 0.9310 ± 0.0057 | 0.9645 ± 0.0091 |
-| CAMeLBERT NLI (new, not in the paper) | 0.9079 ± 0.0059 | 0.8719 ± 0.0049 | 0.8847 ± 0.0077 | 0.9727 ± 0.0019 | 0.9369 ± 0.0042 | 0.9650 ± 0.0066 |
+| CAMeLBERT NLI (new, not in the paper) | 0.9079 ± 0.0059 | 0.8719 ± 0.0049 | 0.8847 ± 0.0077 | 0.9727 ± 0.0019 | 0.9369 ± 0.0042 | 0.9650 ± 0.0067 |
 
 **Differences** in mean ROC-AUC, with paired bootstrap 95% intervals (resampled rows, the same resamples for every run):
 
@@ -125,6 +125,25 @@ Every number above is computed from files in [`results/`](results/): the scores 
 dev and held-out (`results/predictions/`, keyed by row ID and generator only), the record of each
 run (`results/runs/`) and the published Table 2 (`results/published_table2.csv`).
 `python -m halluscoring report --check` computes everything again and compares.
+
+## What the results show
+
+- **Reading the gold answer helps every encoder on every split.** NLI is above QA for all three
+  encoders, and every 95% interval for the difference is above zero. The gain is largest on
+  held-out, where the generators are new.
+- **The corrected distillation does not help.** The KD student is slightly worse than the same
+  encoder without distillation on full dev, and on clean dev and held-out its interval includes
+  zero. The small KD gain in the paper (Table 3) came from a single run; with three seeds and the
+  loss of Eq. 3, it does not appear.
+- **One run cannot rank the QA encoders.** On clean dev, the three QA encoders are within about
+  one standard deviation of each other, and their order differs from the paper's.
+- **Choosing the epoch on clean dev changes little.** In these runs it raises clean-dev AUC only
+  slightly (see the table on choosing the epoch), so this problem made the published clean-dev
+  numbers only a little optimistic.
+- **The baselines show what the encoders add.** The QA encoders clearly beat the TF-IDF baseline
+  on clean dev. On held-out, however, the character-similarity baseline, which needs no training,
+  scores higher than every reference-free encoder, which again shows how much the gold answer is
+  worth.
 
 ## How to run
 
